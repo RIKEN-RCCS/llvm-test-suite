@@ -1,0 +1,6 @@
+nan_supported=T
+quiet_eq(1,qnan) result=F invalid=F
+quiet_lt(1,qnan) result=F invalid=F
+signaling_eq(1,qnan) result=F invalid=T
+signaling_lt(1,qnan) result=F invalid=T
+exit 0

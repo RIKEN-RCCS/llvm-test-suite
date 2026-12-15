@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.23 [S1, S3]
 
 module m_g
@@ -37,5 +33,3 @@ program genericStatement_003
   write(*,'(A,F0.1)') 'assign=', c%r
 end program genericStatement_003
 
-! CHECK: plus=4.0
-! CHECK-NEXT: assign=3.0

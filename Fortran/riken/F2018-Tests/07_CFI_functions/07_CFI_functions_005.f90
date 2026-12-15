@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_005.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_005.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_005.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S17]
 
 module m
@@ -44,11 +40,3 @@ program main
   flush(output_unit)
 end program
 
-! CHECK: CFI_setpointer lower_bounds=-2: rc=0
-! CHECK-NEXT: lower_bounds=-2: associated=T T
-! CHECK-NEXT: lower_bounds=-2: bounds=-2 2
-! CHECK-NEXT: lower_bounds=-2: values 1 2 3 4 5
-! CHECK-NEXT: CFI_setpointer lower_bounds=NULL: rc=0
-! CHECK-NEXT: lower_bounds=NULL: associated=T T
-! CHECK-NEXT: CFI_setpointer source=NULL: rc=0
-! CHECK-NEXT: source=NULL: associated=F

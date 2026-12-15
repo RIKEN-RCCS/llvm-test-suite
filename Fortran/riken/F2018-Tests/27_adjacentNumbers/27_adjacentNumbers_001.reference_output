@@ -1,0 +1,7 @@
+datatype_supported=T
+next_up_gt_x=T
+next_down_lt_x=T
+next_up_step_eq_spacing=T
+next_down_of_next_up_eq_x=T
+elemental_applies=T
+exit 0

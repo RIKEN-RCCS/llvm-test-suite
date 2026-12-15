@@ -1,0 +1,5 @@
+datatype_supported=T
+nan_supported=T
+signbit(+nan)=F
+signbit(-nan)=T
+exit 0

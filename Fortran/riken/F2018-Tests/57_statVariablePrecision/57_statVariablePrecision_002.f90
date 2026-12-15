@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.31 [S1, S2, S3, S4, S5]
-
 
 program statVariablePrecision_002
   implicit none
@@ -45,9 +40,3 @@ program statVariablePrecision_002
   end if
   write(*,'(A,L1)') 'k2_dealloc_again_positive_if_representable=', ok
 end program statVariablePrecision_002
-! CHECK: k2_alloc=0
-! CHECK-NEXT: k2_dealloc=0
-! CHECK-NEXT: k2_alloc_again_representable={{[TF]}}
-! CHECK-NEXT: k2_alloc_again_positive_if_representable=T
-! CHECK-NEXT: k2_dealloc_again_representable={{[TF]}}
-! CHECK-NEXT: k2_dealloc_again_positive_if_representable=T

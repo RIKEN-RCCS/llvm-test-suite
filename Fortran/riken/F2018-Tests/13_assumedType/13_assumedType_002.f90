@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/13_assumedType_002.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/13_assumedType_002.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/13_assumedType_002.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.13 [S1, S2, S4]
 
 module m
@@ -37,9 +33,3 @@ program main
   call outer('given', v, v)
 end program
 
-! CHECK: absent rank=1
-! CHECK-NEXT: absent present y=F
-! CHECK-NEXT: x(1)=7
-! CHECK-NEXT: given rank=1
-! CHECK-NEXT: given present y=T
-! CHECK-NEXT: x(1)=7

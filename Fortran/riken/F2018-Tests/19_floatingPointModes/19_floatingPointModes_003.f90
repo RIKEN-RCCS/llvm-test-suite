@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.2 [S2, S3]
-
 
 module floatingPointModes_003_m
   use, intrinsic :: ieee_arithmetic
@@ -45,6 +40,3 @@ program floatingPointModes_003
   call ieee_get_rounding_mode(round_now)
   write(*,'(A,L1)') 'caller_unchanged_after_callee_restore=', round_now == round_orig
 end program floatingPointModes_003
-! CHECK: restore_snap1_eq_orig=T
-! CHECK-NEXT: restore_snap2_eq_up=T
-! CHECK-NEXT: caller_unchanged_after_callee_restore=T

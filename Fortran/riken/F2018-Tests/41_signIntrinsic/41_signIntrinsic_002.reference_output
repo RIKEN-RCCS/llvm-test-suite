@@ -1,0 +1,8 @@
+kinds_differ=T
+sign(2.0,-1.0_dp)_is_-2=T
+kind_is_a(default)=T
+sign(2.0_dp,-3.0)_is_-2=T
+kind_is_a(dp)=T
+sign(-2.0_dp,3.0)_is_2=T
+sign(2.0,-1.0)_is_-2=T
+exit 0

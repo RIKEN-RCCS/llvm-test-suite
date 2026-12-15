@@ -1,0 +1,5 @@
+attribute_t_standard_integer: yes
+pointer_representable: yes
+allocatable_representable: yes
+other_representable: yes
+exit 0

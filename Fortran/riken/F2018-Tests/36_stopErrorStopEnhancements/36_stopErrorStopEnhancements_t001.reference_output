@@ -1,0 +1,4 @@
+before_stop=T
+Fortran STOP: code 3
+
+exit 3

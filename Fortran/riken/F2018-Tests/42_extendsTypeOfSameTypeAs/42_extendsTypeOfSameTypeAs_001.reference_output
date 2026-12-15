@@ -1,0 +1,7 @@
+same(pt,ot)=T
+same(pt,oe)=F
+same(oe,pe)=T
+ext(pe,ot)=T
+ext(pt,oe)=F
+ext(oe,pt)=T
+exit 0

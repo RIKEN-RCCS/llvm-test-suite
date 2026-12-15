@@ -1,0 +1,9 @@
+quiet_eq(1,2)=F
+quiet_ge(1,2)=F
+quiet_gt(1,2)=F
+quiet_le(1,2)=T
+quiet_lt(1,2)=T
+quiet_ne(1,2)=T
+result_kind=T
+elemental_applies=T
+exit 0

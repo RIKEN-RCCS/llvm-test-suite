@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/08_procInterop_001.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/08_procInterop_001.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/08_procInterop_001.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.8 [S1]
 
 module m
@@ -26,5 +22,3 @@ program main
   call c_show(w(2:4), 1)
 end program
 
-! CHECK: whole elem_len=6 rank=0 type_ok=1 text=abcdef
-! CHECK-NEXT: substring elem_len=3 rank=0 type_ok=1 text=bcd

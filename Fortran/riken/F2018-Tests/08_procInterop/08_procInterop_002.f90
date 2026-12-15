@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/08_procInterop_002.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/08_procInterop_002.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/08_procInterop_002.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.8 [S2]
 
 module m
@@ -39,9 +35,3 @@ program main
   call c_show_alloc(b, 1)
 end program
 
-! CHECK: assumed_shape attribute_ok=1 type_ok=1 rank=2
-! CHECK-NEXT: assumed_shape lower_bounds=0 0 extents=2 4 values 1 2 3 4 5 6 7 8
-! CHECK-NEXT: assumed_rank attribute_ok=1 type_ok=1 rank=2
-! CHECK-NEXT: assumed_rank lower_bounds=0 0 extents=2 4
-! CHECK-NEXT: allocatable_unallocated attribute_ok=1 base_addr_null=1
-! CHECK-NEXT: allocatable_allocated attribute_ok=1 base_addr_null=0 lower_bound=2 extent=3 values 20 30 40

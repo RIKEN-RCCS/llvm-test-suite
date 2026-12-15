@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.12 [S1, S3, S4, S5]
 
 module assumedRank_006_m
@@ -37,6 +33,3 @@ program assumedRank_006
   call outer('rank1', v)
   call outer('rank3', w)
 end program assumedRank_006
-! CHECK: scalar inner rank=0 size=1
-! CHECK-NEXT: rank1 inner rank=1 size=3
-! CHECK-NEXT: rank3 inner rank=3 size=8

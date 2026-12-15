@@ -1,0 +1,4 @@
+support_noarg_eq_denormal=T
+support_scalar_eq_denormal=T
+support_array_eq_denormal=T
+exit 0

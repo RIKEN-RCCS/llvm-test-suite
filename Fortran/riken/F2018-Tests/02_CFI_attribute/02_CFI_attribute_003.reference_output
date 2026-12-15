@@ -1,0 +1,3 @@
+attribute: other
+matches_expected: yes
+exit 0

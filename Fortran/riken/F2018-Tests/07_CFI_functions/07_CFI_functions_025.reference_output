@@ -1,0 +1,6 @@
+CFI_allocate rc=0 base_addr_null=0
+CFI_deallocate rc=0 base_addr_null=1
+after CFI_allocate and CFI_deallocate: associated=F
+CFI_deallocate rc=0 base_addr_null=1
+Fortran allocate then CFI_deallocate: associated=F
+exit 0

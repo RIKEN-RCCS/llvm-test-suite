@@ -1,0 +1,4 @@
+r=3 6 9 12
+outer_w_unchanged=T
+outer_h=7
+exit 0

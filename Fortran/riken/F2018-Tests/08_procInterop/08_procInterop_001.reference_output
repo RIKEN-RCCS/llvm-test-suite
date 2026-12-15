@@ -1,0 +1,3 @@
+whole elem_len=6 rank=0 type_ok=1 text=abcdef
+substring elem_len=3 rank=0 type_ok=1 text=bcd
+exit 0

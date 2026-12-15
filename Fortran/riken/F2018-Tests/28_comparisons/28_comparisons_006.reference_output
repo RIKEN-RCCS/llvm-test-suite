@@ -1,0 +1,4 @@
+nan_supported=T
+complex_eq invalid=F
+complex_ne invalid=F
+exit 0

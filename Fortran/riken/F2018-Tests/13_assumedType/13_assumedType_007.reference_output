@@ -1,0 +1,7 @@
+absent rank=0
+absent present y=F
+absent shape size=0
+given rank=0
+given present y=T
+given shape size=0
+exit 0

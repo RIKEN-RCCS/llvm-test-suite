@@ -1,0 +1,4 @@
+c_loc size first=7
+c_loc shape first=7
+c_loc rank first=10
+exit 0

@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.5 [S2]
-
 
 program fusedMultiplyAdd_003
   use, intrinsic :: ieee_arithmetic
@@ -27,6 +22,3 @@ program fusedMultiplyAdd_003
   write(*,'(A,L1)') 'rounded_product_plus_c_eq_0=', (product + c) == 0.0
   call ieee_set_rounding_mode(saved_round)
 end program fusedMultiplyAdd_003
-! CHECK: nearest_supported=T
-! CHECK-NEXT: fma_eq_1=T
-! CHECK-NEXT: rounded_product_plus_c_eq_0=T

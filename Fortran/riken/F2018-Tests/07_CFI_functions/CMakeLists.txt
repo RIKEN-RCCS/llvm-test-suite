@@ -1,0 +1,40 @@
+# Auto-generated while integrating the riken F2018 test set into the
+# CMake-driven test-suite build (see ../README.md). `_cNNN` sources are
+# negative tests (expect a compile-time diagnostic) and are not built.
+
+# Not built (see ../README.md):
+#   07_CFI_functions_020.f90: CFI_establish rejects CFI_type_other
+#   07_CFI_functions_029.f90: CFI_setpointer returns CFI_INVALID_ELEM_LEN for a deferred-length character pointer result instead of setting its elem_len (interp. F18/024)
+
+riken_f2018_fortran_c_test(07_CFI_functions_001 SOURCES 07_CFI_functions_001.f90 07_CFI_functions_001.c)
+riken_f2018_fortran_c_test(07_CFI_functions_002 SOURCES 07_CFI_functions_002.f90 07_CFI_functions_002.c)
+riken_f2018_fortran_c_test(07_CFI_functions_003 SOURCES 07_CFI_functions_003.f90 07_CFI_functions_003.c)
+riken_f2018_fortran_c_test(07_CFI_functions_004 SOURCES 07_CFI_functions_004.f90 07_CFI_functions_004.c)
+riken_f2018_fortran_c_test(07_CFI_functions_005 SOURCES 07_CFI_functions_005.f90 07_CFI_functions_005.c)
+riken_f2018_fortran_c_test(07_CFI_functions_006 SOURCES 07_CFI_functions_006.f90 07_CFI_functions_006.c)
+riken_f2018_fortran_c_test(07_CFI_functions_007 SOURCES 07_CFI_functions_007.f90 07_CFI_functions_007.c)
+riken_f2018_fortran_c_test(07_CFI_functions_008 SOURCES 07_CFI_functions_008.f90 07_CFI_functions_008.c)
+riken_f2018_fortran_c_test(07_CFI_functions_009 SOURCES 07_CFI_functions_009.f90 07_CFI_functions_009.c)
+riken_f2018_fortran_c_test(07_CFI_functions_010 SOURCES 07_CFI_functions_010.f90 07_CFI_functions_010.c)
+riken_f2018_fortran_c_test(07_CFI_functions_011 SOURCES 07_CFI_functions_011.f90 07_CFI_functions_011.c)
+riken_f2018_fortran_c_test(07_CFI_functions_012 SOURCES 07_CFI_functions_012.f90 07_CFI_functions_012.c)
+riken_f2018_fortran_c_test(07_CFI_functions_013 SOURCES 07_CFI_functions_013.f90 07_CFI_functions_013.c)
+riken_f2018_fortran_c_test(07_CFI_functions_014 SOURCES 07_CFI_functions_014.f90 07_CFI_functions_014.c)
+riken_f2018_fortran_c_test(07_CFI_functions_015 SOURCES 07_CFI_functions_015.f90 07_CFI_functions_015.c)
+riken_f2018_fortran_c_test(07_CFI_functions_016 SOURCES 07_CFI_functions_016.f90 07_CFI_functions_016.c)
+riken_f2018_fortran_c_test(07_CFI_functions_017 SOURCES 07_CFI_functions_017.f90 07_CFI_functions_017.c)
+riken_f2018_fortran_c_test(07_CFI_functions_018 SOURCES 07_CFI_functions_018.f90 07_CFI_functions_018.c)
+riken_f2018_fortran_c_test(07_CFI_functions_019 SOURCES 07_CFI_functions_019.f90 07_CFI_functions_019.c)
+riken_f2018_fortran_c_test(07_CFI_functions_021 SOURCES 07_CFI_functions_021.f90 07_CFI_functions_021.c)
+riken_f2018_fortran_c_test(07_CFI_functions_022 SOURCES 07_CFI_functions_022.f90 07_CFI_functions_022.c)
+riken_f2018_fortran_c_test(07_CFI_functions_023 SOURCES 07_CFI_functions_023.f90 07_CFI_functions_023.c)
+riken_f2018_fortran_c_test(07_CFI_functions_024 SOURCES 07_CFI_functions_024.f90 07_CFI_functions_024.c)
+riken_f2018_fortran_c_test(07_CFI_functions_025 SOURCES 07_CFI_functions_025.f90 07_CFI_functions_025.c)
+riken_f2018_fortran_c_test(07_CFI_functions_026 SOURCES 07_CFI_functions_026.f90 07_CFI_functions_026.c)
+riken_f2018_fortran_c_test(07_CFI_functions_027 SOURCES 07_CFI_functions_027.f90 07_CFI_functions_027.c)
+riken_f2018_fortran_c_test(07_CFI_functions_028 SOURCES 07_CFI_functions_028.f90 07_CFI_functions_028.c)
+riken_f2018_fortran_c_test(07_CFI_functions_030 SOURCES 07_CFI_functions_030.f90 07_CFI_functions_030.c)
+riken_f2018_fortran_c_test(07_CFI_functions_031 SOURCES 07_CFI_functions_031.f90 07_CFI_functions_031.c)
+riken_f2018_fortran_c_test(07_CFI_functions_032 SOURCES 07_CFI_functions_032.f90 07_CFI_functions_032.c)
+
+file(COPY lit.local.cfg DESTINATION "${CMAKE_CURRENT_BINARY_DIR}")

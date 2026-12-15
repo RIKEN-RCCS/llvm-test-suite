@@ -1,0 +1,4 @@
+establish CFI_attribute_other: success=yes attribute=other
+establish CFI_attribute_pointer: success=yes attribute=pointer
+establish CFI_attribute_allocatable: success=yes attribute=allocatable
+exit 0

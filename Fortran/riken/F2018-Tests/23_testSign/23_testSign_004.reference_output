@@ -1,0 +1,6 @@
+datatype_supported=T
+nan_supported=T
+invalid_flag_supported=T
+signbit(-snan)=T
+invalid_not_signaled=T
+exit 0

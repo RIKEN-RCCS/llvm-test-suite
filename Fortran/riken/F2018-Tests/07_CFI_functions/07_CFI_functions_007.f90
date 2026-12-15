@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_007.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_007.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_007.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S22, S24, S25]
 
 module m
@@ -38,8 +34,3 @@ program main
   print '(a,l1,a,i0,a,a)', 'char: allocated=', allocated(s), ' len=', len(s), ' value=', s
 end program
 
-! CHECK: pointer CFI_allocate rc=0
-! CHECK-NEXT: pointer: associated=T
-! CHECK-NEXT: pointer: lbound= 1 0 ubound= 3 2
-! CHECK-NEXT: char CFI_allocate rc=0 elem_len=7
-! CHECK-NEXT: char: allocated=T len=7 value=abcdefg

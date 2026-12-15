@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.28 [S1, S2, S4, S5]
 
 program dimArgumentRestriction_002
@@ -38,14 +34,3 @@ contains
   end subroutine
 end program dimArgumentRestriction_002
 
-! CHECK: sum_d1=3 7 11
-! CHECK-NEXT: product_d1=2 12 30
-! CHECK-NEXT: maxval_d1=2 4 6
-! CHECK-NEXT: iall_d1=0 0 4
-! CHECK-NEXT: iany_d1=3 7 7
-! CHECK-NEXT: iparity_d1=3 7 3
-! CHECK-NEXT: norm2_d1_ok=T
-! CHECK-NEXT: sum_d2=9 12
-! CHECK-NEXT: product_d2=15 48
-! CHECK-NEXT: minval_d2=1 2
-! CHECK-NEXT: norm2_d2_ok=T

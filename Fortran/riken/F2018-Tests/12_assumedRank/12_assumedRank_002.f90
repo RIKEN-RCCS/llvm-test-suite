@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.12 [S1, S3, S4, S5]
 
 module assumedRank_002_m
@@ -60,12 +56,3 @@ program assumedRank_002
   expected = c_loc(w)
   call caller(w)
 end program assumedRank_002
-! CHECK: scalar outer c_loc_same=T c_sizeof/elem=1
-! CHECK-NEXT: scalar inner c_loc_same=T c_sizeof/elem=1 rank=0
-! CHECK-NEXT: rank1 outer c_loc_same=T c_sizeof/elem=3
-! CHECK-NEXT: rank1 inner c_loc_same=T c_sizeof/elem=3 rank=1
-! CHECK-NEXT: rank2 outer c_loc_same=T c_sizeof/elem=6
-! CHECK-NEXT: rank2 inner c_loc_same=T c_sizeof/elem=6 rank=2
-! CHECK-NEXT: rank3 outer c_loc_same=T c_sizeof/elem=8
-! CHECK-NEXT: rank3 inner c_loc_same=T c_sizeof/elem=8 rank=3
-! CHECK-NEXT: assumed-size c_loc_same=T rank=2

@@ -1,0 +1,3 @@
+same(null_pt,ot)=T
+ext(assoc_pe,ot)=T
+exit 0

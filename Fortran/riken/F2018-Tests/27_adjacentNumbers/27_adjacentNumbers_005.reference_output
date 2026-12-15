@@ -1,0 +1,7 @@
+datatype_supported_real64=T
+result_kind_real64=T
+next_up(1)_step_eq_spacing=T
+next_down(1)_step_eq_half_spacing=T
+next_up(-2.5)_eq_nearest=T
+next_down(-2.5)_eq_nearest=T
+exit 0

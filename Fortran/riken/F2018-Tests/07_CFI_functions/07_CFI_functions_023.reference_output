@@ -1,0 +1,4 @@
+section into pointer: rc=0
+section pointer: associated=T size=3
+section pointer: values 20 40 60
+exit 0

@@ -1,0 +1,7 @@
+range_ok=T
+huge_ik=F
+huge_ik+1=T
+-2*huge_ik=T
+huge_lk_same_kind=F
+result_is_default_logical=T
+exit 0

@@ -1,0 +1,4 @@
+rank: 1
+elem_len: 8
+dim[0]: lower_bound=0 extent=-1 sm=8
+exit 0

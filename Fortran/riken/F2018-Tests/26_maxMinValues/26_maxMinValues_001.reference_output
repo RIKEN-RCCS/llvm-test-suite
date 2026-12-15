@@ -1,0 +1,7 @@
+max_num(2,-3)=2.0
+max_num_mag(2,-3)=-3.0
+min_num(2,-3)=-3.0
+min_num_mag(2,-3)=2.0
+result_kind=T
+elemental_applies=T
+exit 0

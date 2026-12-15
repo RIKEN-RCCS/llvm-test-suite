@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.5 [S2, S3]
-
 
 program fusedMultiplyAdd_005
   use, intrinsic :: ieee_arithmetic
@@ -62,10 +57,3 @@ program fusedMultiplyAdd_005
       ' inexact=', inexact_flag
   write(*,'(A,L1)') 'fma(tiny,tiny,0) underflow=', final_underflow_flag
 end program fusedMultiplyAdd_005
-! CHECK: underflow_flag_supported=T
-! CHECK-NEXT: inexact_flag_supported=T
-! CHECK-NEXT: nearest_supported=T
-! CHECK-NEXT: halting_supported=T
-! CHECK-NEXT: product_alone underflow=T
-! CHECK-NEXT: fma(tiny,tiny,1) result_eq_1=T underflow=F inexact=T
-! CHECK-NEXT: fma(tiny,tiny,0) underflow=T

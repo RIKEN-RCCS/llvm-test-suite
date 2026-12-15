@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.5 [S2]
-
 
 program fusedMultiplyAdd_002
   use, intrinsic :: ieee_arithmetic
@@ -35,8 +30,3 @@ program fusedMultiplyAdd_002
 
   call ieee_set_rounding_mode(saved)
 end program fusedMultiplyAdd_002
-! CHECK: rounding_supported=T
-! CHECK-NEXT: nearest fma=16785408.0 neg=-16785408.0
-! CHECK-NEXT: to_zero fma=16785408.0 neg=-16785408.0
-! CHECK-NEXT: up fma=16785410.0 neg=-16785408.0
-! CHECK-NEXT: down fma=16785408.0 neg=-16785410.0

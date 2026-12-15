@@ -1,0 +1,8 @@
+[i0]
+base_addr: null
+elem_len: 4
+version_is_CFI_VERSION: yes
+rank: 0
+type_is_CFI_type_t: yes
+attribute: allocatable
+exit 0

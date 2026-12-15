@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.11 [S4]
-
 
 program reduce_003
   implicit none
@@ -20,4 +15,3 @@ contains
     add = a + b
   end function add
 end program reduce_003
-! CHECK: ordered_sum_is_1e-20=T

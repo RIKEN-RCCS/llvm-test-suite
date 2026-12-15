@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.18 [S1, S3]
 
 program impliedDoVariableKind_006
@@ -14,4 +10,3 @@ program impliedDoVariableKind_006
   write(*,'(A,I0)') 'nested_sum=', sum(b)
 end program impliedDoVariableKind_006
 
-! CHECK: nested_sum=6

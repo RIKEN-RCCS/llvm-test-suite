@@ -1,0 +1,8 @@
+signaling_eq(1,2)=F
+signaling_ge(1,2)=F
+signaling_gt(1,2)=F
+signaling_le(1,2)=T
+signaling_lt(1,2)=T
+signaling_ne(1,2)=T
+result_kind=T
+exit 0

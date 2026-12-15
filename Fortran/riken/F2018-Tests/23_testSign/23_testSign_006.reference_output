@@ -1,0 +1,5 @@
+datatype_supported=T
+subnormal_supported=T
+signbit(+subnormal)=F
+signbit(-subnormal)=T
+exit 0

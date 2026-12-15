@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.11 [S1]
 
 module m
@@ -32,5 +28,3 @@ program main
   print '(a,l1)', 'c_loc_second=', c_associated(p1, p3)
 end program
 
-! CHECK: c_loc_first=T
-! CHECK-NEXT: c_loc_second=F

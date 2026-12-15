@@ -1,0 +1,5 @@
+inexact_flag_supported=T
+inexact_halting_supported=T
+product_alone inexact=T
+fma(4097,4097,-16785408) result_eq_1=T inexact=F
+exit 0

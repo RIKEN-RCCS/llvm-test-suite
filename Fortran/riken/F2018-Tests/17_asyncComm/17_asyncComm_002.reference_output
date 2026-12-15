@@ -1,0 +1,4 @@
+continued k=1000
+isend sent= 1 2 3 4
+after_wait buf= -1 -1 -1 -1
+exit 0

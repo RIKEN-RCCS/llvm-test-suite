@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.30 [S5]
 
 program hexadecimalEditing_006
@@ -24,5 +20,3 @@ program hexadecimalEditing_006
   write(*,'(A,I0,A,L1)') 'read_decimal_iostat=', ios, ' read_decimal_is_2.5=', y == 2.5_dp + n
 end program hexadecimalEditing_006
 
-! CHECK: read_hex_iostat=0 read_hex_is_2.5=T
-! CHECK-NEXT: read_decimal_iostat=0 read_decimal_is_2.5=T

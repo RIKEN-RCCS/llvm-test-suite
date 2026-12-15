@@ -1,0 +1,9 @@
+CFI_setpointer lower_bounds=-2: rc=0
+lower_bounds=-2: associated=T T
+lower_bounds=-2: bounds=-2 2
+lower_bounds=-2: values 1 2 3 4 5
+CFI_setpointer lower_bounds=NULL: rc=0
+lower_bounds=NULL: associated=T T
+CFI_setpointer source=NULL: rc=0
+source=NULL: associated=F
+exit 0

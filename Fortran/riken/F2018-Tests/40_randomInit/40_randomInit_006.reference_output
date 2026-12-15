@@ -1,0 +1,4 @@
+seed_size_ok=T
+self_invoke_ok=T
+seeds_equal_across_runs=T
+exit 0

@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.10 [S2, S3, S5]
-
 
 program adjacentNumbers_002
   use, intrinsic :: ieee_arithmetic
@@ -41,12 +36,3 @@ program adjacentNumbers_002
   write(*,'(A,L1)') 'next_up_of_qnan_is_nan=', ieee_is_nan(ieee_next_up(qnan))
   write(*,'(A,L1)') 'next_down_of_qnan_is_nan=', ieee_is_nan(ieee_next_down(qnan))
 end program adjacentNumbers_002
-! CHECK: datatype_supported=T
-! CHECK-NEXT: inf_supported=T
-! CHECK-NEXT: nan_supported=T
-! CHECK-NEXT: next_up_of_pos_inf_eq_pos_inf=T
-! CHECK-NEXT: next_down_of_neg_inf_eq_neg_inf=T
-! CHECK-NEXT: next_down_of_pos_inf_eq_huge=T
-! CHECK-NEXT: next_up_of_neg_inf_eq_minus_huge=T
-! CHECK-NEXT: next_up_of_qnan_is_nan=T
-! CHECK-NEXT: next_down_of_qnan_is_nan=T

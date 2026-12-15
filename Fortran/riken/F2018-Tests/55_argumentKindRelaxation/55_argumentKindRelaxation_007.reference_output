@@ -1,0 +1,4 @@
+kinds_covered=T
+halting_supported=T
+set_false_get_any=F
+exit 0

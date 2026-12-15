@@ -1,0 +1,4 @@
+get_radix2_eq_omitted=T
+set_radix2_effective=T
+omitted_follows_radix2=T
+exit 0

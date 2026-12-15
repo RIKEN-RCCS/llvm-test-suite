@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.31 [S1, S2, S3, S4]
-
 
 program statVariablePrecision_001
   implicit none
@@ -47,16 +42,3 @@ program statVariablePrecision_001
 
   write(*,'(A,L1)') 'continued=', .true.
 end program statVariablePrecision_001
-! CHECK: k4_alloc=0
-! CHECK-NEXT: k4_alloc_again_positive=T
-! CHECK-NEXT: k4_dealloc=0
-! CHECK-NEXT: k4_dealloc_again_positive=T
-! CHECK-NEXT: kd_alloc=0
-! CHECK-NEXT: kd_alloc_again_positive=T
-! CHECK-NEXT: kd_dealloc=0
-! CHECK-NEXT: kd_dealloc_again_positive=T
-! CHECK-NEXT: k18_alloc=0
-! CHECK-NEXT: k18_alloc_again_positive=T
-! CHECK-NEXT: k18_dealloc=0
-! CHECK-NEXT: k18_dealloc_again_positive=T
-! CHECK-NEXT: continued=T

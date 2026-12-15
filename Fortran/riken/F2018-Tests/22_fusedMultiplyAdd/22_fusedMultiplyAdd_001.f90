@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.5 [S1, S2]
-
 
 program fusedMultiplyAdd_001
   use, intrinsic :: ieee_arithmetic
@@ -26,7 +21,3 @@ program fusedMultiplyAdd_001
   write(*,'(A,L1)') 'kind_real64=', kind(ieee_fma(a64, b64, c64)) == real64
   write(*,'(A,L1)') 'elemental_applies=', all(ieee_fma([a, b], [b, c], [c, a]) == [22.0, 38.0])
 end program fusedMultiplyAdd_001
-! CHECK: fma(3,5,7)=22.0
-! CHECK-NEXT: kind_default=T
-! CHECK-NEXT: kind_real64=T
-! CHECK-NEXT: elemental_applies=T

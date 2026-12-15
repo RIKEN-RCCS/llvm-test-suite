@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.2 [S1, S2, S3]
-
 
 program floatingPointModes_001
   use, intrinsic :: ieee_arithmetic
@@ -48,8 +43,3 @@ program floatingPointModes_001
   write(*,'(A,L1)') 'underflow_restored=', underflow_after .eqv. underflow_before
   write(*,'(A,L1)') 'halting_restored=', halting_after .eqv. halting_before
 end program floatingPointModes_001
-! CHECK: underflow_control_supported=T
-! CHECK-NEXT: halting_supported=T
-! CHECK-NEXT: rounding_restored=T
-! CHECK-NEXT: underflow_restored=T
-! CHECK-NEXT: halting_restored=T

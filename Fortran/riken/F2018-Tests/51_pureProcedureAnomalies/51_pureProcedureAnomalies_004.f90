@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.25 [S2, S4]
 
 module m_cfun
@@ -40,5 +36,3 @@ program pureProcedureAnomalies_004
   write(*,'(A,L1)') 'c_funloc_other=', same_funloc(pn)
 end program pureProcedureAnomalies_004
 
-! CHECK: c_funloc_same=T
-! CHECK-NEXT: c_funloc_other=F

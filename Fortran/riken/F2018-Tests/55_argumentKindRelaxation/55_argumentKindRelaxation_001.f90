@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.29 [S1, S4]
 
 program argumentKindRelaxation_001
@@ -24,6 +20,3 @@ program argumentKindRelaxation_001
   end if
 end program argumentKindRelaxation_001
 
-! CHECK: ik18_wider=T
-! CHECK-NEXT: year_plausible=T
-! CHECK-NEXT: month_valid=T

@@ -1,0 +1,3 @@
+struct component: rc=0 elem_len_ok=1 sm_ok=1 values 0.5 1.5 2.5
+complex imaginary part: rc=0 elem_len_ok=1 sm_ok=1 values -1.0 -2.0
+exit 0

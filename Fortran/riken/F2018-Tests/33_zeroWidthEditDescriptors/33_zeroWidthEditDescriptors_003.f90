@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.5 [S1, S5, S6, S7]
 
 program zeroWidthEditDescriptors_003
@@ -23,5 +19,3 @@ program zeroWidthEditDescriptors_003
   write(*,'(A,A,A)') 'g0.3_f=[', line(1:index(line, '|') - 1), ']'
 end program zeroWidthEditDescriptors_003
 
-! CHECK: g0.3_e=[{{0?}}.125E+{{[0-9]+}}]
-! CHECK-NEXT: g0.3_f=[12.5]

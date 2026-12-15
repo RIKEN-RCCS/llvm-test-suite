@@ -1,0 +1,4 @@
+nan_supported=T
+quiet(1,snan) ge gt le lt ne result= F F F F T invalid= T T T T T
+signaling(1,snan) ge gt le lt ne result= F F F F T invalid= T T T T T
+exit 0

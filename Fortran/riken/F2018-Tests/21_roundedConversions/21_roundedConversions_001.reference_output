@@ -1,0 +1,7 @@
+kind_from_real_omitted=T
+kind_from_integer_omitted=T
+kind_from_real_real32=T
+kind_from_real_real64=T
+kind_from_integer_real64=T
+elemental_applies=T
+exit 0

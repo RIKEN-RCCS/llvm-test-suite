@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.13 [S4, S5]
 
 module m
@@ -26,7 +22,3 @@ program main
   call inspect('strided', a(1:6:2))
 end program
 
-! CHECK: contig is_contiguous=T
-! CHECK-NEXT: contig lbound=1
-! CHECK-NEXT: strided is_contiguous=T
-! CHECK-NEXT: strided lbound=1

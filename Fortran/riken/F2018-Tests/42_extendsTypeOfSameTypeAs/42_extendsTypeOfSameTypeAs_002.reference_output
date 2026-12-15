@@ -1,0 +1,4 @@
+same(pt,pe)=F
+ext(pe,pt)=T
+ext(pt,pt)=T
+exit 0

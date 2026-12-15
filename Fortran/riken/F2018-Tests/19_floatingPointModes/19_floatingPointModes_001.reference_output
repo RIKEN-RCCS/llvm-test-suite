@@ -1,0 +1,6 @@
+underflow_control_supported=T
+halting_supported=T
+rounding_restored=T
+underflow_restored=T
+halting_restored=T
+exit 0

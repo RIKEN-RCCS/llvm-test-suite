@@ -1,0 +1,6 @@
+rank=2
+size(dim=rank)=-1
+shape=3,-1
+size=-3
+final lbound=1 ubound=-1
+exit 0

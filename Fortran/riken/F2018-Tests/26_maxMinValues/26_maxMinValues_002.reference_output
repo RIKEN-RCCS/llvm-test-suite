@@ -1,0 +1,7 @@
+nan_supported=T
+max_num(2,qnan)=2.0
+max_num(qnan,2)=2.0
+min_num(2,qnan)=2.0
+max_num_mag(2,qnan)=2.0
+min_num_mag(2,qnan)=2.0
+exit 0

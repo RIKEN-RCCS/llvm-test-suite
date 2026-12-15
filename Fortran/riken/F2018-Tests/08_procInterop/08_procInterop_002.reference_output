@@ -1,0 +1,7 @@
+assumed_shape attribute_ok=1 type_ok=1 rank=2
+assumed_shape lower_bounds=0 0 extents=2 4 values 1 2 3 4 5 6 7 8
+assumed_rank attribute_ok=1 type_ok=1 rank=2
+assumed_rank lower_bounds=0 0 extents=2 4
+allocatable_unallocated attribute_ok=1 base_addr_null=1
+allocatable_allocated attribute_ok=1 base_addr_null=0 lower_bound=2 extent=3 values 20 30 40
+exit 0

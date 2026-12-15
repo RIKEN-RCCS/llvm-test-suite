@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -c -o %t.f.o && %cc %S/17_asyncComm.c -c -o %t.c.o && %flang %t.f.o %t.c.o -lpthread -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -c -o %t.f.o && %cc %S/17_asyncComm.c -c -o %t.c.o && %gfortran %t.f.o %t.c.o -lpthread -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -c -o %t.f.o && %cc %S/17_asyncComm.c -c -o %t.c.o && %nvfortran %t.f.o %t.c.o -lpthread -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.17 [S1, S2, S6]
 
 program asyncComm_001
@@ -35,6 +31,3 @@ program asyncComm_001
   write(*,'(A,I0)') 'continued k=', k
   write(*,'(A,4(1X,I0))') 'after_wait buf=', buf
 end program asyncComm_001
-! CHECK: before_irecv buf= 0 0 0 0
-! CHECK-NEXT: continued k=1000
-! CHECK-NEXT: after_wait buf= 10 20 30 40

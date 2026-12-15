@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.3 [S1]
 
 program propertyInConstantExpression_007
@@ -16,4 +12,3 @@ program propertyInConstantExpression_007
   write(*,'(A,I0)') 'kind_self_param=', z%v
 end program propertyInConstantExpression_007
 
-! CHECK: kind_self_param=40

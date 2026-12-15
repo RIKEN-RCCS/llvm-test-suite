@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.4 [S1, S4]
 
 program inquireEnhancements_001
@@ -27,6 +23,3 @@ program inquireEnhancements_001
   end if
 end program inquireEnhancements_001
 
-! CHECK: unit_not_opened=T
-! CHECK-NEXT: recl_unit=-1
-! CHECK-NEXT: recl_file=-1

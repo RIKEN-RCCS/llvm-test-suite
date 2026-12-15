@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.2 [S1, S2]
 
 program implicitNoneEnhancement_002
@@ -33,4 +29,3 @@ integer function ext_fn(n)
   ext_fn = 2 * n
 end function ext_fn
 
-! CHECK: dummy_procedure=8

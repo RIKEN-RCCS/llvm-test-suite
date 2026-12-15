@@ -1,0 +1,7 @@
+range_ok=T
+huge_sp=F
+2*huge_sp=T
+-2*huge_sp=T
+tiny_sp/1024=F
+sp_to_dp=F
+exit 0

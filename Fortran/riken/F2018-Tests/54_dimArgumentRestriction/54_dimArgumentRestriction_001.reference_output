@@ -1,0 +1,7 @@
+all_d1=F F F
+any_d1=T T T
+parity_d1=T T T
+all_d2=F T
+any_d2=F T
+parity_d2=F T
+exit 0

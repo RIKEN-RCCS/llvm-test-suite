@@ -1,0 +1,4 @@
+scalar inner rank=0 size=1
+rank1 inner rank=1 size=3
+rank3 inner rank=3 size=8
+exit 0

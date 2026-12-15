@@ -1,0 +1,4 @@
+pos_after_pending=T
+size_after_pending=T
+wait_ok=T
+exit 0

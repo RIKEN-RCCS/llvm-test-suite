@@ -1,0 +1,4 @@
+nan_supported=T
+quiet_eq(1,snan) result=F invalid=T
+signaling_eq(1,snan) result=F invalid=T
+exit 0

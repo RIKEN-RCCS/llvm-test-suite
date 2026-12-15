@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.14 [S3]
-
 
 program random_init_001
   implicit none
@@ -33,6 +28,3 @@ program random_init_001
     write(*,'(A)') 'sequences_equal=UNSUPPORTED'
   end if
 end program random_init_001
-! CHECK: seed_size_ok=T
-! CHECK-NEXT: seeds_equal=T
-! CHECK-NEXT: sequences_equal=T

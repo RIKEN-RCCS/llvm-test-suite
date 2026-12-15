@@ -1,0 +1,4 @@
+other null base_addr: rc=0 base_addr_null=1 attribute_ok=1 rank=1
+null base_addr with extents: rc=0 base_addr_null=1
+rank 0 with extents: rc=0 rank=0
+exit 0

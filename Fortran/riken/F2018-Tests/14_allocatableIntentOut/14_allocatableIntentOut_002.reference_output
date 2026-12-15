@@ -1,0 +1,4 @@
+on entry: allocated=F
+base_addr_null before call=0
+base_addr_null after return=0
+exit 0

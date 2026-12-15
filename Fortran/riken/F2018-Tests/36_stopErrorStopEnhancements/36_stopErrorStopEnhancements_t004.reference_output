@@ -1,0 +1,3 @@
+before_stop=T
+Fortran ERROR STOP: failed_y
+exit 1

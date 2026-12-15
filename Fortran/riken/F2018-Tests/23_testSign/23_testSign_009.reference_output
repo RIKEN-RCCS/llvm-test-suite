@@ -1,0 +1,4 @@
+datatype_supported=T
+pure_function=T
+do_concurrent=T
+exit 0

@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.6 [S1, S2, S3, S4, S6]
-
 
 program testSign_003
   use ieee_arithmetic
@@ -29,7 +24,3 @@ program testSign_003
     write(*,'(A)') 'signbit(-nan)=UNSUPPORTED'
   end if
 end program testSign_003
-! CHECK: datatype_supported=T
-! CHECK-NEXT: nan_supported=T
-! CHECK-NEXT: signbit(+nan)=F
-! CHECK-NEXT: signbit(-nan)=T

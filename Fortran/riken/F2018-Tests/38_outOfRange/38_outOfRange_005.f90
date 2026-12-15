@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.10 [S2, S7, S8]
-
 
 program outOfRange_005
   implicit none
@@ -29,6 +24,3 @@ program outOfRange_005
     write(*,'(A)') 'huge_lk_to_dp=UNSUPPORTED'
   end if
 end program outOfRange_005
-! CHECK: range_ok=T
-! CHECK-NEXT: huge_lk_to_sp=F
-! CHECK-NEXT: huge_lk_to_dp=F

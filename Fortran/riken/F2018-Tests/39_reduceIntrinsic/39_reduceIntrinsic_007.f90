@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.11 [S3, S8]
-
 
 program reduce_007
   implicit none
@@ -24,4 +19,3 @@ contains
     mul%e = matmul(a%e, b%e)
   end function mul
 end program reduce_007
-! CHECK: matmul_order=2 1 1 1

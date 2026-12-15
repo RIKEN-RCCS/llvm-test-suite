@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.23 [S4]
 
 module m_g
@@ -34,4 +30,3 @@ program genericStatement_004
   write(*,'(A,F0.2,1X,F0.1)') 'main_generic=', myarea(circle(1.5 + x)), myarea(square(2.0 + x))
 end program genericStatement_004
 
-! CHECK: main_generic=2.25 4.0

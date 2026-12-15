@@ -1,0 +1,2 @@
+rank CFI_MAX_RANK: rc=0 rank_ok=1 extents_ok=1 dim0.extent=2 dimlast.extent=3
+exit 0

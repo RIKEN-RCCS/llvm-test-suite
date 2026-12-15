@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.22 [S2]
 
 program advancingInputSize_002
@@ -20,4 +16,3 @@ program advancingInputSize_002
   close(u)
 end program advancingInputSize_002
 
-! CHECK: size_advance_no=8

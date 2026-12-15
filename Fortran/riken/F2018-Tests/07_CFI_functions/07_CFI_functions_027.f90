@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_027.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_027.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_027.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S15]
 
 module m
@@ -21,4 +17,3 @@ program main
   call c_establish_zero_extent()
 end program
 
-! CHECK: extent 0: rc=0 rank=1 extent=0

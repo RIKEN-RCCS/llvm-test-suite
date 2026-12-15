@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.6 [S1, S2, S3, S4, S6]
-
 
 module testSign_009_m
   use ieee_arithmetic
@@ -40,6 +35,3 @@ program testSign_009
     write(*,'(A)') 'do_concurrent=UNSUPPORTED'
   end if
 end program testSign_009
-! CHECK: datatype_supported=T
-! CHECK-NEXT: pure_function=T
-! CHECK-NEXT: do_concurrent=T

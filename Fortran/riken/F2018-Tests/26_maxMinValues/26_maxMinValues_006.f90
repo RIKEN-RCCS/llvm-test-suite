@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.9 [S4]
-
 
 program maxMinValues_006
   use, intrinsic :: ieee_arithmetic
@@ -49,8 +44,3 @@ program maxMinValues_006
 
   call ieee_set_halting_mode(ieee_invalid, halting)
 end program maxMinValues_006
-! CHECK: nan_supported=T
-! CHECK-NEXT: max_num(qnan,qnan) invalid=F result_nan=T
-! CHECK-NEXT: min_num(qnan,qnan) invalid=F result_nan=T
-! CHECK-NEXT: max_num_mag(qnan,qnan) invalid=F result_nan=T
-! CHECK-NEXT: min_num_mag(qnan,qnan) invalid=F result_nan=T

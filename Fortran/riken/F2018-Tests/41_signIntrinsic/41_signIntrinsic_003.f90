@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.15 [S1, S2]
 
 program signIntrinsic_003
@@ -25,6 +21,3 @@ program signIntrinsic_003
   end if
 end program signIntrinsic_003
 
-! CHECK: kinds_differ=T
-! CHECK-NEXT: array_array= -1 2 -3
-! CHECK-NEXT: scalar_array= -4 4

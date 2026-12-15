@@ -1,0 +1,5 @@
+allocated before call=T
+base_addr_null on entry=1
+descriptor on entry: attribute_ok=1 rank=1 type_ok=1 version_ok=1
+allocated=F
+exit 0

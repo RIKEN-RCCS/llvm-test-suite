@@ -1,0 +1,8 @@
+underflow_flag_supported=T
+inexact_flag_supported=T
+nearest_supported=T
+halting_supported=T
+product_alone underflow=T
+fma(tiny,tiny,1) result_eq_1=T underflow=F inexact=T
+fma(tiny,tiny,0) underflow=T
+exit 0

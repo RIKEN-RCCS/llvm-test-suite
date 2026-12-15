@@ -1,0 +1,5 @@
+CFI_establish rc=0 lower_bound=0 extent=4
+associated=T
+bounds=0 3
+values 11 12 13 14
+exit 0

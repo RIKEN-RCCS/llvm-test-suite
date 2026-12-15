@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/08_procInterop_004.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/08_procInterop_004.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/08_procInterop_004.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.8 [S3]
 
 module m
@@ -33,6 +29,3 @@ program main
   call c_show_array(v, 3)
 end program
 
-! CHECK: int scalar=42
-! CHECK-NEXT: double scalar=1.5
-! CHECK-NEXT: int array 4 5 6

@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.11 [S5, S6, S9]
-
 
 program reduce_005
   implicit none
@@ -26,8 +21,3 @@ contains
     add = a + b
   end function add
 end program reduce_005
-! CHECK: mask_scalar_true=10
-! CHECK-NEXT: mask_scalar_false=7
-! CHECK-NEXT: mask_all_false=0
-! CHECK-NEXT: zero_size=-1
-! CHECK-NEXT: identity_not_used=4

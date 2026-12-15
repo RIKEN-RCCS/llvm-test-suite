@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.12 [S1, S6, S7]
 
 module assumedRank_007_m
@@ -71,11 +67,3 @@ program assumedRank_007
   call bounds_ptr('from1', pu)
   call bounds_ptr('from3', pv)
 end program assumedRank_007
-! CHECK: from1 lbound=1 ubound=3 a(ubound)=30
-! CHECK-NEXT: from1 x lbound=1 ubound=3 x(ubound)=30
-! CHECK-NEXT: from3 lbound=1 ubound=3 a(ubound)=30
-! CHECK-NEXT: from3 x lbound=1 ubound=3 x(ubound)=30
-! CHECK-NEXT: from1 alloc lbound=1 ubound=3 a(ubound)=30
-! CHECK-NEXT: from3 alloc lbound=3 ubound=5 a(ubound)=30
-! CHECK-NEXT: from1 ptr lbound=1 ubound=3 a(ubound)=30
-! CHECK-NEXT: from3 ptr lbound=3 ubound=5 a(ubound)=30

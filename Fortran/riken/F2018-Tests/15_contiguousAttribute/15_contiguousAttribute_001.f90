@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.15 [S1]
 
 module m
@@ -26,9 +22,3 @@ program main
   call req('section', v(1:3))
 end program
 
-! CHECK: whole is_contiguous=T
-! CHECK-NEXT: whole rank=1
-! CHECK-NEXT: whole size=4
-! CHECK-NEXT: section is_contiguous=T
-! CHECK-NEXT: section rank=1
-! CHECK-NEXT: section size=3

@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.23 [S1, S2, S5]
 
 module m_g
@@ -36,5 +32,3 @@ program genericStatement_001
   write(*,'(A,F0.1)') 'area_square=', area(square(2.0 + x))
 end program genericStatement_001
 
-! CHECK: area_circle=2.25
-! CHECK-NEXT: area_square=4.0

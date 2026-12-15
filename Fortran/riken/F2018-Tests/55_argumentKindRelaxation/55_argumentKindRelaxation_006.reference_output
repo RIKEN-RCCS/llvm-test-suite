@@ -1,0 +1,5 @@
+kinds_covered=T
+flag_supported=T
+set_true_get_all=T
+set_false_get_any=F
+exit 0

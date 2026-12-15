@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.11 [S6]
-
 
 program comparisons_006
   use, intrinsic :: ieee_arithmetic
@@ -40,6 +35,3 @@ program comparisons_006
 
   call ieee_set_halting_mode(ieee_invalid, halting)
 end program comparisons_006
-! CHECK: nan_supported=T
-! CHECK-NEXT: complex_eq invalid=F
-! CHECK-NEXT: complex_ne invalid=F

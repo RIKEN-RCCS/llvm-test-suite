@@ -1,0 +1,5 @@
+fma(3,5,7)=22.0
+kind_default=T
+kind_real64=T
+elemental_applies=T
+exit 0

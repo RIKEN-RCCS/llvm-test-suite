@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_018.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_018.c -o %t.o && %gfortran -fcheck=bounds %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_018.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S6, S23, S29]
 
 module m
@@ -21,6 +17,3 @@ program main
   call c_errors()
 end program
 
-! CHECK: CFI_establish attribute not in Table 1: rc={{-?[0-9]+}} detected={{[01]}} unmodified_if_detected=1
-! CHECK-NEXT: CFI_allocate attribute other: rc={{-?[0-9]+}} detected={{[01]}} unmodified_if_detected=1
-! CHECK-NEXT: CFI_section upper bound beyond source: rc={{-?[0-9]+}} detected={{[01]}} unmodified_if_detected=1

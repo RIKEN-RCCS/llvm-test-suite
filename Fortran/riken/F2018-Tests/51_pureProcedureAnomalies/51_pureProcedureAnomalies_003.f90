@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.25 [S3]
 
 module m_val
@@ -27,5 +23,3 @@ program pureProcedureAnomalies_003
   write(*,'(A,I0)') 'm_unchanged=', m
 end program pureProcedureAnomalies_003
 
-! CHECK: result=11
-! CHECK-NEXT: m_unchanged=5

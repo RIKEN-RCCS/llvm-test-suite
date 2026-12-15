@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.11 [S3, S5]
-
 
 program reduce_002
   implicit none
@@ -23,5 +18,3 @@ contains
     first = a
   end function first
 end program reduce_002
-! CHECK: first=5
-! CHECK-NEXT: first_masked=3

@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.30 [S5]
 
 program hexadecimalEditing_005
@@ -35,7 +31,3 @@ program hexadecimalEditing_005
   end if
 end program hexadecimalEditing_005
 
-! CHECK: support=T
-! CHECK-NEXT: ex0.1_inf=[Inf]
-! CHECK-NEXT: ex0.1_-inf=[-Inf]
-! CHECK-NEXT: ex0.1_nan=[NaN]

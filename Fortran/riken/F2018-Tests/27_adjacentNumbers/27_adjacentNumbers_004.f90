@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.10 [S2, S3, S5]
-
 
 program adjacentNumbers_004
   use, intrinsic :: ieee_arithmetic
@@ -29,7 +24,3 @@ program adjacentNumbers_004
     write(*,'(A)') 'next_down(-huge)_is_neg_inf=UNSUPPORTED'
   end if
 end program adjacentNumbers_004
-! CHECK: datatype_supported=T
-! CHECK-NEXT: inf_supported=T
-! CHECK-NEXT: next_up(huge)_is_pos_inf=T
-! CHECK-NEXT: next_down(-huge)_is_neg_inf=T

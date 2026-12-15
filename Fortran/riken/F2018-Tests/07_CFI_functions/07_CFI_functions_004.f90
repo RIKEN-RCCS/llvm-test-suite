@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_004.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_004.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_004.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S11]
 
 module m
@@ -37,8 +33,3 @@ program main
   call c_establish_elem_len()
 end program
 
-! CHECK: char rc=0 elem_len=5 type_ok=1
-! CHECK-NEXT: char len=5 hello
-! CHECK-NEXT: struct rc=0 elem_len_ok=1 type_ok=1
-! CHECK-NEXT: struct size=2 1 0.5 2 1.5
-! CHECK-NEXT: int elem_len=0 rc=0 elem_len_ok=1

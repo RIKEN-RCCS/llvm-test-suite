@@ -1,0 +1,3 @@
+before_stop=T
+done_x
+exit 0

@@ -1,0 +1,4 @@
+recl_stream_unformatted=-2
+recl_stream_formatted=-2
+recl_sequential_positive=T
+exit 0

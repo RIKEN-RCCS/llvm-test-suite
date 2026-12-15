@@ -1,0 +1,5 @@
+kind_omitted=T
+kind_int64=T
+kind_int32=T
+elemental_applies=T
+exit 0

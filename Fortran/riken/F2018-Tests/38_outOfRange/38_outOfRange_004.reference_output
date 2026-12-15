@@ -1,0 +1,9 @@
+inf_supported=T
+nan_supported=T
++inf_to_int=T
+-inf_to_int=T
+nan_to_int=T
++inf_to_int_round=T
++inf_to_real=F
+nan_to_real=F
+exit 0

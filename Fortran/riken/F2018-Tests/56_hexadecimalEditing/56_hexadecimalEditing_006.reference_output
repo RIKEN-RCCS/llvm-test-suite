@@ -1,0 +1,3 @@
+read_hex_iostat=0 read_hex_is_2.5=T
+read_decimal_iostat=0 read_decimal_is_2.5=T
+exit 0

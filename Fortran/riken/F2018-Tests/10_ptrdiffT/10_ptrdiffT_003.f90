@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -c -o %t.f.o && %cc %S/10_ptrdiffT.c -c -o %t.c.o && %flang %t.f.o %t.c.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -c -o %t.f.o && %cc %S/10_ptrdiffT.c -c -o %t.c.o && %gfortran %t.f.o %t.c.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -c -o %t.f.o && %cc %S/10_ptrdiffT.c -c -o %t.c.o && %nvfortran %t.f.o %t.c.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.10 [S1]
 
 program ptrdiffT_003
@@ -19,4 +15,3 @@ program ptrdiffT_003
 
   write(*,'(A,L1)') 'huge==PTRDIFF_MAX=', huge(d) == c_ptrdiff_max()
 end program ptrdiffT_003
-! CHECK: huge==PTRDIFF_MAX=T

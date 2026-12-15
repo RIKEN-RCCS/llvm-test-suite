@@ -1,0 +1,4 @@
+c_diff(v(4),v(1))=3
+c_diff(v(1),v(4))=-3
+-PTRDIFF_MAX==-huge=T
+exit 0

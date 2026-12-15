@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_012.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_012.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_012.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S36, S38]
 
 module m
@@ -39,8 +35,3 @@ program main
   call c_address_scalar(x)
 end program
 
-! CHECK: allocatable lower_bounds=2 0
-! CHECK-NEXT: a(2,0)=21 a(4,0)=41 a(3,1)=30
-! CHECK-NEXT: other lower_bound=0
-! CHECK-NEXT: b(0)=5 b(3)=8
-! CHECK-NEXT: scalar NULL subscripts=99

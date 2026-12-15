@@ -1,0 +1,5 @@
+CFI_index_t_standard_signed_integer_type: yes
+pointer_difference_forward: 99999
+pointer_difference_backward: -99999
+dim_members_are_CFI_index_t: yes
+exit 0

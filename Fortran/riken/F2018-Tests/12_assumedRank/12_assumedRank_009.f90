@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.12 [S1, S3, S5, S6, S7, S8, S11]
 
 module assumedRank_009_m
@@ -47,9 +43,3 @@ program assumedRank_009
   call via_rank(w)
   write(*,'(A,I0)') 'assumed-rank w(1)=', w(1)
 end program assumedRank_009
-! CHECK: fill block=rank(1)
-! CHECK-NEXT: explicit u(1)=8
-! CHECK-NEXT: fill block=rank(*)
-! CHECK-NEXT: assumed-size v(1)=7
-! CHECK-NEXT: fill block=rank(1)
-! CHECK-NEXT: assumed-rank w(1)=8

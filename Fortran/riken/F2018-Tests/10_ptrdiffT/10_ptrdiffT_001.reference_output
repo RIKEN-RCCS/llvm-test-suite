@@ -1,0 +1,2 @@
+storage_size/8==sizeof(ptrdiff_t)=T
+exit 0

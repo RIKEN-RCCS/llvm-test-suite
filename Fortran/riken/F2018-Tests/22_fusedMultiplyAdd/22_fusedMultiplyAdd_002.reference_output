@@ -1,0 +1,6 @@
+rounding_supported=T
+nearest fma=16785408.0 neg=-16785408.0
+to_zero fma=16785408.0 neg=-16785408.0
+up fma=16785410.0 neg=-16785408.0
+down fma=16785408.0 neg=-16785410.0
+exit 0

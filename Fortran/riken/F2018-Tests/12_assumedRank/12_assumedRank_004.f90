@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.12 [S1, S4, S6, S7, S8]
 
 module assumedRank_004_m
@@ -36,5 +32,3 @@ program assumedRank_004
   call caller(v)
   call classify(v)
 end program assumedRank_004
-! CHECK: rank(*) a(1)=1 a(4)=4
-! CHECK-NEXT: rank(2) size=12

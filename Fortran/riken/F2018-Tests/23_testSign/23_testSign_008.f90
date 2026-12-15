@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.6 [S1, S2, S3, S4, S6]
-
 
 program testSign_008
   use ieee_arithmetic
@@ -35,7 +30,3 @@ program testSign_008
     write(*,'(A)') 'zero_size=UNSUPPORTED'
   end if
 end program testSign_008
-! CHECK: datatype_supported=T
-! CHECK-NEXT: rank2_shape=2 3
-! CHECK-NEXT: rank2_values=T
-! CHECK-NEXT: zero_size=0

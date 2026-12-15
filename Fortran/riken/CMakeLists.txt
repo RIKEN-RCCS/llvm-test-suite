@@ -17,3 +17,4 @@ end program
 " RIKEN_HAS_REAL128)
 
 add_subdirectory(F2008-Tests)
+add_subdirectory(F2018-Tests)

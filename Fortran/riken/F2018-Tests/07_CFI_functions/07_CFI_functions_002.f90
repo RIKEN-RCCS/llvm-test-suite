@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_002.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_002.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_002.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S8]
 
 module m
@@ -33,7 +29,3 @@ program main
   call c_establish_null()
 end program
 
-! CHECK: allocatable rc=0 base_addr_null=1 attribute_ok=1
-! CHECK-NEXT: allocated=F
-! CHECK-NEXT: pointer rc=0 base_addr_null=1 attribute_ok=1
-! CHECK-NEXT: associated=F

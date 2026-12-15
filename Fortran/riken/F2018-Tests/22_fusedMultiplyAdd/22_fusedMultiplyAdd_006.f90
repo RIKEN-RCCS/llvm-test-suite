@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.5 [S2, S3]
-
 
 program fusedMultiplyAdd_006
   use, intrinsic :: ieee_arithmetic
@@ -38,7 +33,3 @@ program fusedMultiplyAdd_006
   if (halting_supported) call ieee_set_halting_mode(ieee_inexact, halting)
   write(*,'(A,L1,A,L1)') 'fma(4097,4097,-16785408) result_eq_1=', r == 1.0, ' inexact=', inexact_flag
 end program fusedMultiplyAdd_006
-! CHECK: inexact_flag_supported=T
-! CHECK-NEXT: inexact_halting_supported=T
-! CHECK-NEXT: product_alone inexact=T
-! CHECK-NEXT: fma(4097,4097,-16785408) result_eq_1=T inexact=F

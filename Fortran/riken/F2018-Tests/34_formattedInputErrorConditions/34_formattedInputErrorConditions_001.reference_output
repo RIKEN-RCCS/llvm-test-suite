@@ -1,0 +1,3 @@
+l5_foo_iostat=0 l5_foo_value=F
+i3_blank_iostat=0 i3_blank_value=12
+exit 0

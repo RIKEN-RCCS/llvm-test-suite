@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.28 [S4, S5]
 
 program dimArgumentRestriction_005
@@ -34,5 +30,3 @@ contains
   end function
 end program dimArgumentRestriction_005
 
-! CHECK: reduce_d1=3 7 11
-! CHECK-NEXT: reduce_d2=9 12

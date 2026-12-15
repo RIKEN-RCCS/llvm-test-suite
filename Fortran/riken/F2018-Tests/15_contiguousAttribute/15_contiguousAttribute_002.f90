@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/15_contiguousAttribute_002.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/15_contiguousAttribute_002.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/15_contiguousAttribute_002.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.15 [S2]
 
 module m
@@ -24,5 +20,3 @@ program main
   call c_show(v(1:5:2))
 end program
 
-! CHECK: is_contiguous=1
-! CHECK-NEXT: values 1 3 5

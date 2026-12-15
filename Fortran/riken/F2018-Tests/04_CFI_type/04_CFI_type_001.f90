@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -c -o %t.f.o && %cc %S/04_CFI_type.c -c -o %t.c.o && %flang %t.f.o %t.c.o -o %t && %t | %FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -c -o %t.f.o && %cc %S/04_CFI_type.c -c -o %t.c.o && %gfortran %t.f.o %t.c.o -o %t && %t | %FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -c -o %t.f.o && %cc %S/04_CFI_type.c -c -o %t.c.o && %nvfortran %t.f.o %t.c.o -o %t && %t | %FileCheck %s %}
-
 ! SPEC: N2161 2.4 [S2, S3]
 
 program main
@@ -112,12 +108,3 @@ program main
   call same_code(v_double2)
 end program main
 
-! CHECK: table2_codes_positive: yes
-! CHECK: other_is_negative: yes
-! CHECK: other_distinct_from_all: yes
-! CHECK: struct_distinct_from_all: yes
-! CHECK: all_slots_seen: yes
-! CHECK: descriptor_codes_positive: yes
-! CHECK: double_is_CFI_type_double: yes
-! CHECK: unique_macro_types_match: yes
-! CHECK: same_type_same_code: yes

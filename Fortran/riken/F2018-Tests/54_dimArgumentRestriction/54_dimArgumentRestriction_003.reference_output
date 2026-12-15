@@ -1,0 +1,6 @@
+maxloc_d1=2 2 2
+minloc_d1=1 1 1
+findloc_d1=0 2 0
+maxloc_d2=3 3
+findloc_d2=0 2
+exit 0

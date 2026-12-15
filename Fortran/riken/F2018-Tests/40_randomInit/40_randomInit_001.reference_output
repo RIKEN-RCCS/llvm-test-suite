@@ -1,0 +1,4 @@
+seed_size_ok=T
+seeds_equal=T
+sequences_equal=T
+exit 0

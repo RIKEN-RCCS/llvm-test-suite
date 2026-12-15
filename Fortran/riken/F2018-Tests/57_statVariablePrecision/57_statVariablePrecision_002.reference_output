@@ -1,0 +1,7 @@
+k2_alloc=0
+k2_dealloc=0
+k2_alloc_again_representable=T
+k2_alloc_again_positive_if_representable=T
+k2_dealloc_again_representable=T
+k2_dealloc_again_positive_if_representable=T
+exit 0

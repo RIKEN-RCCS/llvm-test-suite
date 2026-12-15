@@ -1,0 +1,4 @@
+before_stop=T
+Fortran ERROR STOP: code 7
+
+exit 7

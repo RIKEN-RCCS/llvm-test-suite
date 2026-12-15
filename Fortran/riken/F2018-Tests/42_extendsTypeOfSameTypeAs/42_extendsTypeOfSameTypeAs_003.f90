@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.16 [S1, S2, S3]
 
 program extendsTypeOfSameTypeAs_003
@@ -30,5 +26,3 @@ contains
   end subroutine
 end program extendsTypeOfSameTypeAs_003
 
-! CHECK: same(null_pt,ot)=T
-! CHECK-NEXT: ext(assoc_pe,ot)=T

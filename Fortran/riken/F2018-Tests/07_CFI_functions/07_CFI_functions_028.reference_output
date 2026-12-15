@@ -1,0 +1,2 @@
+CFI_establish negative extent: rc=0 detected=0 unmodified_if_detected=1
+exit 0

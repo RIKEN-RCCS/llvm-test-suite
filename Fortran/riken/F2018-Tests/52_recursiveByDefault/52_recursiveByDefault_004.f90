@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.26 [S1, S2]
 
 module m_r
@@ -35,5 +31,3 @@ program recursiveByDefault_004
   write(*,'(A,I0)') 'non_recursive=', square(7 + n)
 end program recursiveByDefault_004
 
-! CHECK: recursive=55
-! CHECK-NEXT: non_recursive=49

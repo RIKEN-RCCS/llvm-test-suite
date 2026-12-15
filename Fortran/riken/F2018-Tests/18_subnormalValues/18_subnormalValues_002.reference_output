@@ -1,0 +1,5 @@
+subnormal_supported=T
+underflow_control_supported=T
+class_positive_subnormal=T
+class_negative_subnormal=T
+exit 0

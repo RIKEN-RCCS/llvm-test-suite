@@ -1,0 +1,6 @@
+datatype_supported=T
+inf_supported=T
+signbit(+inf)=F
+signbit(-inf)=T
+elemental_rank1=T
+exit 0

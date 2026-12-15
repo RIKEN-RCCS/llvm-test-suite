@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.29 [S1, S2, S3, S5]
 
 program argumentKindRelaxation_002
@@ -75,7 +71,3 @@ contains
   end subroutine record
 end program argumentKindRelaxation_002
 
-! CHECK: ik18_wider=T
-! CHECK-NEXT: kinds_covered=T
-! CHECK-NEXT: cmdstat_all=0
-! CHECK-NEXT: exitstat_all_3=T

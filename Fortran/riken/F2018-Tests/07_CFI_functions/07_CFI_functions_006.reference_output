@@ -1,0 +1,9 @@
+CFI_allocate rc=0
+allocated=T
+bounds=2 5
+values 10 20 30 40
+CFI_deallocate rc=0 base_addr_null=1
+deallocated: allocated=F
+CFI_deallocate rc=0 base_addr_null=1
+Fortran allocate then CFI_deallocate: allocated=F
+exit 0

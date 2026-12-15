@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.7 [S1]
 
 module m
@@ -51,6 +47,3 @@ program genericProcedureRules_005
   write(*,'(A,A,1X,I0)') 'keyword=', trim(who), acc
 end program genericProcedureRules_005
 
-! CHECK: one=run1 2
-! CHECK-NEXT: two=run2 4
-! CHECK-NEXT: keyword=run2 3

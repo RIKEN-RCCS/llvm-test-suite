@@ -1,0 +1,14 @@
+k4_alloc=0
+k4_alloc_again_positive=T
+k4_dealloc=0
+k4_dealloc_again_positive=T
+kd_alloc=0
+kd_alloc_again_positive=T
+kd_dealloc=0
+kd_dealloc_again_positive=T
+k18_alloc=0
+k18_alloc_again_positive=T
+k18_dealloc=0
+k18_dealloc_again_positive=T
+continued=T
+exit 0

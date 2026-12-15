@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/08_procInterop_005.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/08_procInterop_005.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/08_procInterop_005.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.8 [S5]
 
 module m
@@ -37,5 +33,3 @@ program main
   call c_call()
 end program
 
-! CHECK: double size=3 1.0 2.0 3.0
-! CHECK-NEXT: struct size=2 1 0.5 2 1.5

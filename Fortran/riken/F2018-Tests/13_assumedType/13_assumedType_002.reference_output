@@ -1,0 +1,7 @@
+absent rank=1
+absent present y=F
+x(1)=7
+given rank=1
+given present y=T
+x(1)=7
+exit 0

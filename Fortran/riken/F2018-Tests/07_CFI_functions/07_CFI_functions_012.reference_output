@@ -1,0 +1,6 @@
+allocatable lower_bounds=2 0
+a(2,0)=21 a(4,0)=41 a(3,1)=30
+other lower_bound=0
+b(0)=5 b(3)=8
+scalar NULL subscripts=99
+exit 0

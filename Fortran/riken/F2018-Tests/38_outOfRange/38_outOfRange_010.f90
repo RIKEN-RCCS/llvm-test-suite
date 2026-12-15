@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.10 [S4, S5, S9]
-
 
 program outOfRange_010
   implicit none
@@ -40,10 +35,3 @@ program outOfRange_010
     write(*,'(A)') 'round_true(-(h+1.5))=UNSUPPORTED'
   end if
 end program outOfRange_010
-! CHECK: range_ok=T
-! CHECK-NEXT: precision_ok=T
-! CHECK-NEXT: int(-huge-1)=F
-! CHECK-NEXT: int(-huge-2)=T
-! CHECK-NEXT: trunc(-(h+1.9))=F
-! CHECK-NEXT: round_true(-(h+0.9))=F
-! CHECK-NEXT: round_true(-(h+1.5))=T

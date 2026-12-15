@@ -1,0 +1,11 @@
+[d1]
+base_addr: nonnull
+elem_len: 8
+version_is_CFI_VERSION: yes
+rank: 1
+type_is_CFI_type_t: yes
+attribute: other
+dim[0].lower_bound: 0
+dim[0].extent: 5
+dim[0].sm: 16
+exit 0

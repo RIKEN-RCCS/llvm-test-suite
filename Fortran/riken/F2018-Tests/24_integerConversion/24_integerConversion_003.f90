@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.7 [S5]
-
 
 program integerConversion_003
   use, intrinsic :: ieee_arithmetic
@@ -28,4 +23,3 @@ program integerConversion_003
 
   write(*,'(A,L1)') 'out_of_range_signals_invalid=', invalid_flag
 end program integerConversion_003
-! CHECK: out_of_range_signals_invalid=T

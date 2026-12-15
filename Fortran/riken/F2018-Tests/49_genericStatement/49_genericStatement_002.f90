@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.23 [S1, S6]
 
 module m_g
@@ -29,4 +25,3 @@ program genericStatement_002
   write(*,'(A,F0.1)') 'perim_circle=', perim(circle(1.5 + x))
 end program genericStatement_002
 
-! CHECK: perim_circle=3.0

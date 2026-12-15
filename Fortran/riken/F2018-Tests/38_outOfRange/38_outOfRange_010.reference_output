@@ -1,0 +1,8 @@
+range_ok=T
+precision_ok=T
+int(-huge-1)=F
+int(-huge-2)=T
+trunc(-(h+1.9))=F
+round_true(-(h+0.9))=F
+round_true(-(h+1.5))=T
+exit 0

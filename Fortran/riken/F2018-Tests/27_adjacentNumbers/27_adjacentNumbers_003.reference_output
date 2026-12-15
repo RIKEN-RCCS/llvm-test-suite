@@ -1,0 +1,5 @@
+datatype_supported=T
+nan_supported=T
+next_up(snan) invalid=T result_nan=T
+next_up(normal) invalid=F
+exit 0

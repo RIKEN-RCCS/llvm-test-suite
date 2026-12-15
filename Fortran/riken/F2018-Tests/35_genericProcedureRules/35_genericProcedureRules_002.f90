@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.7 [S1]
 
 module m
@@ -44,5 +40,3 @@ program genericProcedureRules_002
   write(*,'(A,I0)') 'two=', ev(seven, three)
 end program genericProcedureRules_002
 
-! CHECK: one=7
-! CHECK-NEXT: two=73

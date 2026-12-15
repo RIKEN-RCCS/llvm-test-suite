@@ -1,0 +1,4 @@
+nearest_supported=T
+fma_eq_1=T
+rounded_product_plus_c_eq_0=T
+exit 0

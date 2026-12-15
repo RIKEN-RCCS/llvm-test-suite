@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.6 [S1, S2, S3, S4, S6]
-
 
 program testSign_005
   use ieee_arithmetic
@@ -34,9 +29,3 @@ program testSign_005
     write(*,'(A)') 'dp_result_is_default_logical=UNSUPPORTED'
   end if
 end program testSign_005
-! CHECK: dp_datatype_supported=T
-! CHECK-NEXT: dp_signbit(+1.5)=F
-! CHECK-NEXT: dp_signbit(-1.5)=T
-! CHECK-NEXT: dp_signbit(+0.0)=F
-! CHECK-NEXT: dp_signbit(-0.0)=T
-! CHECK-NEXT: dp_result_is_default_logical=T

@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.5 [S2, S3]
-
 
 program fusedMultiplyAdd_004
   use, intrinsic :: ieee_arithmetic
@@ -42,9 +37,3 @@ program fusedMultiplyAdd_004
   write(*,'(A,L1)') 'overflow_not_signalled=', .not. overflow_flag
   write(*,'(A,L1)') 'final_overflow_signalled=', final_overflow_flag
 end program fusedMultiplyAdd_004
-! CHECK: overflow_flag_supported=T
-! CHECK-NEXT: overflow_halting_supported=T
-! CHECK-NEXT: fma_result_finite=T
-! CHECK-NEXT: fma_result_eq_huge=T
-! CHECK-NEXT: overflow_not_signalled=T
-! CHECK-NEXT: final_overflow_signalled=T

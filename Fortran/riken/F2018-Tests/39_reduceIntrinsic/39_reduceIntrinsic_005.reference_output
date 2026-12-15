@@ -1,0 +1,6 @@
+mask_scalar_true=10
+mask_scalar_false=7
+mask_all_false=0
+zero_size=-1
+identity_not_used=4
+exit 0

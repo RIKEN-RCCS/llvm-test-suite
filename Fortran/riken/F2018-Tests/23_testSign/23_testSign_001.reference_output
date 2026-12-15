@@ -1,0 +1,7 @@
+datatype_supported=T
+signbit(+1.5)=F
+signbit(-1.5)=T
+signbit(+0.0)=F
+signbit(-0.0)=T
+result_is_default_logical=T
+exit 0

@@ -1,0 +1,4 @@
+before_irecv buf= 0 0 0 0
+continued k=1000
+after_wait buf= 10 20 30 40
+exit 0

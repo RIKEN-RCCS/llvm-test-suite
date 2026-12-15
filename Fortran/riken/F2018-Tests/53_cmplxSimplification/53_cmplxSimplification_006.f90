@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.27 [S1, S2, S3]
 
 program cmplxSimplification_006
@@ -26,5 +22,3 @@ program cmplxSimplification_006
   end if
 end program cmplxSimplification_006
 
-! CHECK: kinds_differ=T
-! CHECK-NEXT: kind_expr=T

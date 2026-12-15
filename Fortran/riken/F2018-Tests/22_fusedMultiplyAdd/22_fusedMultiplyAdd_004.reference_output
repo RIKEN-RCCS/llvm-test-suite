@@ -1,0 +1,7 @@
+overflow_flag_supported=T
+overflow_halting_supported=T
+fma_result_finite=T
+fma_result_eq_huge=T
+overflow_not_signalled=T
+final_overflow_signalled=T
+exit 0

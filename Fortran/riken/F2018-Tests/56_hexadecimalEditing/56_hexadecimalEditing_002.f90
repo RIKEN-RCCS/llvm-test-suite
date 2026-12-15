@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.30 [S1, S7]
 
 program hexadecimalEditing_002
@@ -19,4 +15,3 @@ program hexadecimalEditing_002
   write(*,'(A)') 'ex0.1_zero=[' // trim(buf) // ']'
 end program hexadecimalEditing_002
 
-! CHECK: ex0.1_zero=[0X0.0P+0]

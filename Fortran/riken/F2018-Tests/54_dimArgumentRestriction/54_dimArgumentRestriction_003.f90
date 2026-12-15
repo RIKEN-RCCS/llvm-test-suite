@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.28 [S1, S2, S4]
 
 program dimArgumentRestriction_003
@@ -32,8 +28,3 @@ contains
   end subroutine
 end program dimArgumentRestriction_003
 
-! CHECK: maxloc_d1=2 2 2
-! CHECK-NEXT: minloc_d1=1 1 1
-! CHECK-NEXT: findloc_d1=0 2 0
-! CHECK-NEXT: maxloc_d2=3 3
-! CHECK-NEXT: findloc_d2=0 2

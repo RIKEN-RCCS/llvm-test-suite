@@ -1,0 +1,7 @@
+dp_datatype_supported=T
+dp_signbit(+1.5)=F
+dp_signbit(-1.5)=T
+dp_signbit(+0.0)=F
+dp_signbit(-0.0)=T
+dp_result_is_default_logical=T
+exit 0

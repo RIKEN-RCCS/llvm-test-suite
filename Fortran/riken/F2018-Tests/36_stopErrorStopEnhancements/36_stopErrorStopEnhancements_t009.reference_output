@@ -1,0 +1,2 @@
+before_stop=T
+exit 1

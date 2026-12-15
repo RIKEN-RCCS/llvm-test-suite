@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.9 [S4]
-
 
 program maxMinValues_002
   use, intrinsic :: ieee_arithmetic
@@ -29,9 +24,3 @@ program maxMinValues_002
   write(*,'(A,F0.1)') 'max_num_mag(2,qnan)=', ieee_max_num_mag(x, qnan)
   write(*,'(A,F0.1)') 'min_num_mag(2,qnan)=', ieee_min_num_mag(x, qnan)
 end program maxMinValues_002
-! CHECK: nan_supported=T
-! CHECK-NEXT: max_num(2,qnan)=2.0
-! CHECK-NEXT: max_num(qnan,2)=2.0
-! CHECK-NEXT: min_num(2,qnan)=2.0
-! CHECK-NEXT: max_num_mag(2,qnan)=2.0
-! CHECK-NEXT: min_num_mag(2,qnan)=2.0

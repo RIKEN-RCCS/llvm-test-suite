@@ -1,0 +1,6 @@
+pointer_defined: yes
+allocatable_defined: yes
+other_defined: yes
+nonnegative: yes
+distinct: yes
+exit 0

@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.11 [S1, S2, S3, S4]
-
 
 program comparisons_010
   use, intrinsic :: ieee_arithmetic
@@ -61,6 +56,3 @@ program comparisons_010
   write(*,'(A,5L2,A,5L2)') 'signaling(1,snan) ge gt le lt ne result=', r, ' invalid=', flag
   call ieee_set_halting_mode(ieee_invalid, halting)
 end program comparisons_010
-! CHECK: nan_supported=T
-! CHECK-NEXT: quiet(1,snan) ge gt le lt ne result= F F F F T invalid= T T T T T
-! CHECK-NEXT: signaling(1,snan) ge gt le lt ne result= F F F F T invalid= T T T T T

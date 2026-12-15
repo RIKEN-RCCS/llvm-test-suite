@@ -1,0 +1,5 @@
+blk rank(0) x=7
+blk rank(1) x=8,9
+blk default rank=2
+blk rank(*) x(1)=1 x(4)=4
+exit 0

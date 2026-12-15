@@ -1,0 +1,10 @@
+datatype_supported=T
+inf_supported=T
+nan_supported=T
+next_up_of_pos_inf_eq_pos_inf=T
+next_down_of_neg_inf_eq_neg_inf=T
+next_down_of_pos_inf_eq_huge=T
+next_up_of_neg_inf_eq_minus_huge=T
+next_up_of_qnan_is_nan=T
+next_down_of_qnan_is_nan=T
+exit 0

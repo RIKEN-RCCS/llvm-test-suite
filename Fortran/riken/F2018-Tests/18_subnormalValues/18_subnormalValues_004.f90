@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.1 [S1, S3], 4.10 [S2, S4]
-
 
 program subnormalValues_004
   use, intrinsic :: ieee_arithmetic
@@ -32,8 +27,3 @@ program subnormalValues_004
   write(*,'(A,L1)') 'tiny_is_positive_normal=', &
        ieee_class(smallest_normal) == ieee_positive_normal
 end program subnormalValues_004
-! CHECK: subnormal_supported=T
-! CHECK-NEXT: datatype_supported=T
-! CHECK-NEXT: below_tiny_lt_tiny=T
-! CHECK-NEXT: below_tiny_is_positive_subnormal=T
-! CHECK-NEXT: tiny_is_positive_normal=T

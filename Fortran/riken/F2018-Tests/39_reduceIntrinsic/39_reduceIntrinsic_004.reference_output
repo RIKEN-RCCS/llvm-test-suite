@@ -1,0 +1,6 @@
+add_dim1=3 7 11
+add_dim2=9 12
+first_dim1=1 3 5
+first_dim2=1 2
+rank1_dim1_rank=0
+exit 0

@@ -1,0 +1,6 @@
+base_addr: nonnull
+attribute: allocatable
+elem_len: 8
+type==CFI_type_double: yes
+type!=CFI_type_other: yes
+exit 0

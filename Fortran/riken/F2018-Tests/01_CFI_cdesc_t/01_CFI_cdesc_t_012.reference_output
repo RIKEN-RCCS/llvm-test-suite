@@ -1,0 +1,4 @@
+establish rank 0: success=yes rank=0 version==CFI_VERSION=yes
+establish rank 1: success=yes rank=1 version==CFI_VERSION=yes
+establish rank 7: success=yes rank=7 version==CFI_VERSION=yes
+exit 0

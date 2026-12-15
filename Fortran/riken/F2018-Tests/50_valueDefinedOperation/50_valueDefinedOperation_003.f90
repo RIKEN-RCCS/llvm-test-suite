@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.24 [S2, S3]
 
 module m_v
@@ -35,5 +31,3 @@ program valueDefinedOperation_003
   write(*,'(A,I0)') 'k_unchanged=', k
 end program valueDefinedOperation_003
 
-! CHECK: assigned=20
-! CHECK-NEXT: k_unchanged=2

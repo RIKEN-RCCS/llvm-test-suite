@@ -1,0 +1,4 @@
+CFI_setpointer rc=0
+associated=T T
+value=42
+exit 0

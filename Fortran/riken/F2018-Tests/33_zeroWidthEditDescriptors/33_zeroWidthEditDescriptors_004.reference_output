@@ -1,0 +1,6 @@
+g0.3_int=[42]
+g0.3_int_neg=[-7]
+g0.3_true=[T]
+g0.3_false=[F]
+g0.3_char=[abc]
+exit 0

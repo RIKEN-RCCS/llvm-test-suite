@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -c -o %t.f.o && %cc %S/02_CFI_attribute_check_attr.c -c -o %t.c.o && %flang %t.f.o %t.c.o -o %t && %t | %FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -c -o %t.f.o && %cc %S/02_CFI_attribute_check_attr.c -c -o %t.c.o && %gfortran %t.f.o %t.c.o -o %t && %t | %FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -c -o %t.f.o && %cc %S/02_CFI_attribute_check_attr.c -c -o %t.c.o && %nvfortran %t.f.o %t.c.o -o %t && %t | %FileCheck %s %}
-
 ! SPEC: N2161 2.2 [S3]
 
 program main
@@ -22,5 +18,3 @@ program main
   call check_attr(s, expect_other)
 end program main
 
-! CHECK: attribute: other
-! CHECK-NEXT: matches_expected: yes

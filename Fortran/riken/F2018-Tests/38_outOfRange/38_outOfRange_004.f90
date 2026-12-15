@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.10 [S2, S3, S6]
-
 
 program outOfRange_004
   use, intrinsic :: ieee_arithmetic, only: ieee_support_inf, ieee_support_nan, &
@@ -47,11 +42,3 @@ program outOfRange_004
     write(*,'(A)') 'nan_to_real=UNSUPPORTED'
   end if
 end program outOfRange_004
-! CHECK: inf_supported=T
-! CHECK-NEXT: nan_supported=T
-! CHECK-NEXT: +inf_to_int=T
-! CHECK-NEXT: -inf_to_int=T
-! CHECK-NEXT: nan_to_int=T
-! CHECK-NEXT: +inf_to_int_round=T
-! CHECK-NEXT: +inf_to_real=F
-! CHECK-NEXT: nan_to_real=F

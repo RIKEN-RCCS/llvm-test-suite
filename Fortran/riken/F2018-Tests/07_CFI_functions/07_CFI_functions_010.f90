@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_010.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_010.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_010.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S32, S33, S35]
 
 module m
@@ -36,5 +32,3 @@ program main
   call c_select_complex(z)
 end program
 
-! CHECK: struct component: rc=0 elem_len_ok=1 sm_ok=1 values 0.5 1.5 2.5
-! CHECK-NEXT: complex imaginary part: rc=0 elem_len_ok=1 sm_ok=1 values -1.0 -2.0

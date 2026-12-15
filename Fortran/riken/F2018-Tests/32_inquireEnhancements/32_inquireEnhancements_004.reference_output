@@ -1,0 +1,3 @@
+pos_after_pending_read=T
+wait_ok=T
+exit 0

@@ -1,0 +1,10 @@
+[c0]
+base_addr: nonnull
+elem_len: 5
+version_is_CFI_VERSION: yes
+rank: 0
+type_is_CFI_type_t: yes
+attribute: other
+type_is_CFI_type_char: yes
+value: 12345
+exit 0

@@ -1,0 +1,7 @@
+fill block=rank(1)
+explicit u(1)=8
+fill block=rank(*)
+assumed-size v(1)=7
+fill block=rank(1)
+assumed-rank w(1)=8
+exit 0

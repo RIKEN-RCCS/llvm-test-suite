@@ -1,0 +1,4 @@
+real_value_preserved=T
+integer_value_preserved=T
+real_to_real64_preserved=T
+exit 0

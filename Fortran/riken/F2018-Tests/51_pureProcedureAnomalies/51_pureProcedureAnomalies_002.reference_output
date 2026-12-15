@@ -1,0 +1,4 @@
+c_associated_null=F
+c_sizeof_ok=T
+c_loc_associated=T
+exit 0

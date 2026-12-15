@@ -1,0 +1,4 @@
+f_check present=T
+f_check value=13
+f_check present=F
+exit 0

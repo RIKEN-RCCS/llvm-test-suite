@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_025.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_025.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_025.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S22, S26]
 
 module m
@@ -36,8 +32,3 @@ program main
   print '(a,l1)', 'Fortran allocate then CFI_deallocate: associated=', associated(q)
 end program
 
-! CHECK: CFI_allocate rc=0 base_addr_null=0
-! CHECK-NEXT: CFI_deallocate rc=0 base_addr_null=1
-! CHECK-NEXT: after CFI_allocate and CFI_deallocate: associated=F
-! CHECK-NEXT: CFI_deallocate rc=0 base_addr_null=1
-! CHECK-NEXT: Fortran allocate then CFI_deallocate: associated=F

@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_009.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_009.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_009.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S28, S31]
 
 module m
@@ -35,11 +31,3 @@ program main
   call c_section_defaults(a)
 end program
 
-! CHECK: CFI_section lower_bounds=NULL rc=0
-! CHECK-NEXT: lower_bounds=NULL: size=3 values 1 3 5
-! CHECK-NEXT: CFI_section upper_bounds=NULL rc=0
-! CHECK-NEXT: upper_bounds=NULL: size=3 values 2 4 6
-! CHECK-NEXT: CFI_section strides=NULL rc=0
-! CHECK-NEXT: strides=NULL: size=3 values 2 3 4
-! CHECK-NEXT: CFI_section all NULL rc=0
-! CHECK-NEXT: all NULL: size=6 values 1 2 3 4 5 6

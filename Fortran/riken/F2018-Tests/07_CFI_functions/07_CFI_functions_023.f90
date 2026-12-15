@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_023.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_023.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_023.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S28, S29, S30]
 
 module m
@@ -34,6 +30,3 @@ program main
   flush(output_unit)
 end program
 
-! CHECK: section into pointer: rc=0
-! CHECK-NEXT: section pointer: associated=T size=3
-! CHECK-NEXT: section pointer: values 20 40 60

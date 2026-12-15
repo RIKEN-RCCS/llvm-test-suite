@@ -1,0 +1,5 @@
+nan_supported=T
+quiet_ne(1,qnan) result=T invalid=F
+signaling_ne(1,qnan) result=T invalid=T
+ne_operator(1,qnan) result=T invalid=F
+exit 0

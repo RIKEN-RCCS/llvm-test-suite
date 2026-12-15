@@ -1,0 +1,15 @@
+contig rank=1
+contig present y=F
+contig lbound=1
+contig ubound=3
+contig shape=3
+contig size=3
+contig is_contiguous=T
+strided rank=1
+strided present y=T
+strided lbound=1
+strided ubound=3
+strided shape=3
+strided size=3
+strided is_contiguous=F
+exit 0

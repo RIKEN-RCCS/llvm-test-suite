@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_001.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_001.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_001.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S5, S12, S14, S42]
 
 module m
@@ -29,10 +25,3 @@ program main
   call c_establish_array()
 end program
 
-! CHECK: CFI_establish rc=0
-! CHECK-NEXT: base_addr_ok=1 elem_len_ok=1 version_ok=1
-! CHECK-NEXT: rank=2 type_ok=1 attribute_ok=1
-! CHECK-NEXT: dim0 lower_bound=0 extent=2 sm_ok=1
-! CHECK-NEXT: dim1 lower_bound=0 extent=3 sm_ok=1
-! CHECK-NEXT: shape 2 3
-! CHECK-NEXT: values 1.0 2.0 3.0 4.0 5.0 6.0

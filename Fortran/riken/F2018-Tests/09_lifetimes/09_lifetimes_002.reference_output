@@ -1,0 +1,4 @@
+CFI_setpointer rc=0
+associated(p,src)=T
+p= 10 20 30 40
+exit 0

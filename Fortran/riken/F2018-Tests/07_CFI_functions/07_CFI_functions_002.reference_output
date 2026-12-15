@@ -1,0 +1,5 @@
+allocatable rc=0 base_addr_null=1 attribute_ok=1
+allocated=F
+pointer rc=0 base_addr_null=1 attribute_ok=1
+associated=F
+exit 0

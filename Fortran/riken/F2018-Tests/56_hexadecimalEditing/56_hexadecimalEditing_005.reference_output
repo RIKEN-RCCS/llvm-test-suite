@@ -1,0 +1,5 @@
+support=T
+ex0.1_inf=[Inf]
+ex0.1_-inf=[-Inf]
+ex0.1_nan=[NaN]
+exit 0

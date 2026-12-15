@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.11 [S4, S5]
 
 module m
@@ -37,5 +33,3 @@ program main
   print '(a,i0)', 'c_f_procpointer_call=', pp(3 + n, 4)
 end program
 
-! CHECK: c_funloc_associated=T
-! CHECK-NEXT: c_f_procpointer_call=7

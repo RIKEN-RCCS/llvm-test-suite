@@ -1,0 +1,4 @@
+kinds_differ=T
+array_array= -1 2 -3
+scalar_array= -4 4
+exit 0

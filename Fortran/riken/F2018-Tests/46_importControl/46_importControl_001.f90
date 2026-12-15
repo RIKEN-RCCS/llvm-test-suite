@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.20 [S1, S2, S5]
 
 program importControl_001
@@ -22,5 +18,3 @@ contains
   end subroutine sub
 end program importControl_001
 
-! CHECK: only_a=10
-! CHECK-NEXT: local_b=5

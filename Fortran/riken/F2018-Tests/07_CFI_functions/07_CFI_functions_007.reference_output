@@ -1,0 +1,6 @@
+pointer CFI_allocate rc=0
+pointer: associated=T
+pointer: lbound= 1 0 ubound= 3 2
+char CFI_allocate rc=0 elem_len=7
+char: allocated=T len=7 value=abcdefg
+exit 0

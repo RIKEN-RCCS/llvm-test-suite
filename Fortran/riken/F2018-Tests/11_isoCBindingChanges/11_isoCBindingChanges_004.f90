@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.11 [S3, S8]
 
 module mc
@@ -45,4 +41,3 @@ program main
   call c_free(raw)
 end program
 
-! CHECK: c_f_pointer_derived=99 x -7 y

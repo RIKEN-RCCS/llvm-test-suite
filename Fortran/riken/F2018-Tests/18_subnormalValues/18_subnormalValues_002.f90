@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.1 [S1, S3]
-
 
 program subnormalValues_002
   use, intrinsic :: ieee_arithmetic
@@ -35,7 +30,3 @@ program subnormalValues_002
     write(*,'(A)') 'class_negative_subnormal=UNSUPPORTED'
   end if
 end program subnormalValues_002
-! CHECK: subnormal_supported=T
-! CHECK-NEXT: underflow_control_supported=T
-! CHECK-NEXT: class_positive_subnormal=T
-! CHECK-NEXT: class_negative_subnormal=T

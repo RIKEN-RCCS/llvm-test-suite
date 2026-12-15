@@ -1,0 +1,6 @@
+subnormal_supported=T
+datatype_supported=T
+below_tiny_lt_tiny=T
+below_tiny_is_positive_subnormal=T
+tiny_is_positive_normal=T
+exit 0

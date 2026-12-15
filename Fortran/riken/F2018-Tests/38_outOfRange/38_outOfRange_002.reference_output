@@ -1,0 +1,8 @@
+precision_ok=T
+trunc(h+0.9)=F
+round_false(h+0.9)=F
+round_true(h+0.9)=T
+round_true(h+0.5)=T
+round_true(2.5)=F
+trunc(-2h)=T
+exit 0

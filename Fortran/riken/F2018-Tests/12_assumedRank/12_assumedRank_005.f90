@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.12 [S1, S3, S10]
 
 module assumedRank_005_m
@@ -31,8 +27,3 @@ program assumedRank_005
   v = command_argument_count()
   call caller(v)
 end program assumedRank_005
-! CHECK: rank=2
-! CHECK-NEXT: size(dim=rank)=-1
-! CHECK-NEXT: shape=3,-1
-! CHECK-NEXT: size=-3
-! CHECK-NEXT: final lbound=1 ubound=-1

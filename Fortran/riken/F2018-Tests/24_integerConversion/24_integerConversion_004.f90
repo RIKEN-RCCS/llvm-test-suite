@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.7 [S6]
-
 
 program integerConversion_004
   use, intrinsic :: ieee_arithmetic
@@ -44,6 +39,3 @@ program integerConversion_004
   write(*,'(A,L1)') 'inexact_consistent_other_input=', first .eqv. other
   write(*,'(A,L1)') 'exact_input_no_inexact=', .not. exact_flag
 end program integerConversion_004
-! CHECK: inexact_consistent=T
-! CHECK-NEXT: inexact_consistent_other_input=T
-! CHECK-NEXT: exact_input_no_inexact=T

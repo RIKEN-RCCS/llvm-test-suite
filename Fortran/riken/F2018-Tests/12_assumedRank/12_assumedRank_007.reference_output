@@ -1,0 +1,9 @@
+from1 lbound=1 ubound=3 a(ubound)=30
+from1 x lbound=1 ubound=3 x(ubound)=30
+from3 lbound=1 ubound=3 a(ubound)=30
+from3 x lbound=1 ubound=3 x(ubound)=30
+from1 alloc lbound=1 ubound=3 a(ubound)=30
+from3 alloc lbound=3 ubound=5 a(ubound)=30
+from1 ptr lbound=1 ubound=3 a(ubound)=30
+from3 ptr lbound=3 ubound=5 a(ubound)=30
+exit 0

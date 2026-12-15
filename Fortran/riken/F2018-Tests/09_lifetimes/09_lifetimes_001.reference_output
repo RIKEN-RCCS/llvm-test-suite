@@ -1,0 +1,4 @@
+CFI_address a= 1 2 3
+CFI_deallocate rc=0 base_addr_null=1
+allocated(a)=F
+exit 0

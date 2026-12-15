@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/08_procInterop_006.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/08_procInterop_006.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/08_procInterop_006.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.8 [S2, S4, S5]
 
 module m
@@ -31,5 +27,3 @@ program main
   call c_call()
 end program
 
-! CHECK: allocatable_char base_addr_null=0 elem_len=7 text=fortran
-! CHECK-NEXT: pointer_int base_addr_null=0 lower_bound=3 extent=3 values 30 40 50

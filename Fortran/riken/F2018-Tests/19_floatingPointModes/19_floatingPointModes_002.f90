@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.2 [S2, S3]
-
 
 program floatingPointModes_002
   use, intrinsic :: ieee_arithmetic
@@ -34,5 +29,3 @@ program floatingPointModes_002
   write(*,'(A,L1)') 'rounding_restored_after_arith=', round_after == round_before
   write(*,'(A,L1)') 'arith_result_positive=', c > 0.0
 end program floatingPointModes_002
-! CHECK: rounding_restored_after_arith=T
-! CHECK-NEXT: arith_result_positive=T

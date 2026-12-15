@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.13 [S2, S4]
 
 module m
@@ -28,9 +24,3 @@ program main
   call inspect('given', i, i)
 end program
 
-! CHECK: absent rank=0
-! CHECK-NEXT: absent present y=F
-! CHECK-NEXT: absent shape size=0
-! CHECK-NEXT: given rank=0
-! CHECK-NEXT: given present y=T
-! CHECK-NEXT: given shape size=0

@@ -1,0 +1,4 @@
+negative_subnormal_eq_denormal=T
+positive_subnormal_eq_denormal=T
+ieee_subnormal_referenced=T
+exit 0

@@ -1,0 +1,4 @@
+radix_real64=2
+mixed_kind_same_radix=T
+mixed_kind_rem_eq_minus1=T
+exit 0

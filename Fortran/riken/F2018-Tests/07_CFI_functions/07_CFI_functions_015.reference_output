@@ -1,0 +1,4 @@
+CFI_SUCCESS=0
+others nonzero=1
+pairwise distinct=1
+exit 0

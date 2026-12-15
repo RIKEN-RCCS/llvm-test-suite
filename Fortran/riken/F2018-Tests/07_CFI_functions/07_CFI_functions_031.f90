@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/07_CFI_functions_031.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/07_CFI_functions_031.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/07_CFI_functions_031.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.7 [S33]
 
 module m
@@ -26,4 +22,3 @@ program main
   call c_select_imag_rank2(z)
 end program
 
-! CHECK: rank 2: rc=0 rank=2 elem_len_ok=1 extents=2,3 sm_ok=1 values -1.0 -2.0 -3.0 -4.0 -5.0 -6.0

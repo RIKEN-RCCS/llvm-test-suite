@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.18 [S1, S4]
 
 program impliedDoVariableKind_003
@@ -19,5 +15,3 @@ program impliedDoVariableKind_003
   write(*,'(A,L1)') 'outer_i_is_0.5=', i == 0.5
 end program impliedDoVariableKind_003
 
-! CHECK: values=0 2 2
-! CHECK-NEXT: outer_i_is_0.5=T

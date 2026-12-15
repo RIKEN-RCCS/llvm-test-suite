@@ -1,0 +1,7 @@
+whole is_contiguous=T
+whole rank=1
+whole size=4
+section is_contiguous=T
+section rank=1
+section size=3
+exit 0

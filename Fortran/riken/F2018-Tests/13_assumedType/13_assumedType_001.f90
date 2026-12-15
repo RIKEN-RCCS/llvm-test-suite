@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/13_assumedType_001.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/13_assumedType_001.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/13_assumedType_001.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.13 [S1, S2]
 
 module m
@@ -28,5 +24,3 @@ program main
   call c_show_double(d)
 end program
 
-! CHECK: int=42
-! CHECK-NEXT: double=3.5

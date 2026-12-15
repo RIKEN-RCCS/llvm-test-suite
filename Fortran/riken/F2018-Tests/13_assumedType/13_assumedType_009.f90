@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/13_assumedType_009.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/13_assumedType_009.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/13_assumedType_009.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.13 [S2, S3, S4, S6]
 
 module m
@@ -41,6 +37,3 @@ program main
   call pass_rank(w)
 end program
 
-! CHECK: c_loc size first=7
-! CHECK-NEXT: c_loc shape first=7
-! CHECK-NEXT: c_loc rank first=10

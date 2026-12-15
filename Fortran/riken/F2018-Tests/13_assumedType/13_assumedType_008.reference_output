@@ -1,0 +1,5 @@
+contig is_contiguous=T
+contig lbound=1
+strided is_contiguous=T
+strided lbound=1
+exit 0

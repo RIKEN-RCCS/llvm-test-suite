@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/09_lifetimes_002.c -o %t.o && %flang %s %t.o -o %t && %t | %FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/09_lifetimes_002.c -o %t.o && %gfortran %s %t.o -o %t && %t | %FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/09_lifetimes_002.c -o %t.o && %nvfortran %s %t.o -o %t && %t | %FileCheck %s %}
-
 ! SPEC: N2161 2.9 [S2, S5]
 
 module m
@@ -29,6 +25,3 @@ program main
   print '(a,4(1x,i0))', 'p=', p
 end program
 
-! CHECK: CFI_setpointer rc=0
-! CHECK-NEXT: associated(p,src)=T
-! CHECK-NEXT: p= 10 20 30 40

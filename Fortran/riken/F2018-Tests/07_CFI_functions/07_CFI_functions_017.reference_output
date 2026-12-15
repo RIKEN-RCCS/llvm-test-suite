@@ -1,0 +1,3 @@
+CFI_establish character elem_len=0: rc=13 detected=1 unmodified_if_detected=1
+CFI_establish rank CFI_MAX_RANK+1: rc=14 detected=1 unmodified_if_detected=1
+exit 0

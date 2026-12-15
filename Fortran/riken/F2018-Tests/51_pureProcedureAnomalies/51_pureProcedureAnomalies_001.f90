@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.25 [S1]
 
 module m_pure
@@ -41,6 +37,3 @@ program pureProcedureAnomalies_001
   write(*,'(A,3(1X,I0))') 'elemental=', half([2, 4, 6] + n)
 end program pureProcedureAnomalies_001
 
-! CHECK: pure_function=T
-! CHECK-NEXT: pure_subroutine=ok
-! CHECK-NEXT: elemental= 1 2 3

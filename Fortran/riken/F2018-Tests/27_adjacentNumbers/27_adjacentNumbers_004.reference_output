@@ -1,0 +1,5 @@
+datatype_supported=T
+inf_supported=T
+next_up(huge)_is_pos_inf=T
+next_down(-huge)_is_neg_inf=T
+exit 0

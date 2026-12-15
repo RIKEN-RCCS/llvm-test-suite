@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/16_optionalArguments_002.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/16_optionalArguments_002.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/16_optionalArguments_002.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.16 [S2]
 
 module m
@@ -29,6 +25,3 @@ program main
   call c_call()
 end program
 
-! CHECK: f_check present=T
-! CHECK-NEXT: f_check value=13
-! CHECK-NEXT: f_check present=F

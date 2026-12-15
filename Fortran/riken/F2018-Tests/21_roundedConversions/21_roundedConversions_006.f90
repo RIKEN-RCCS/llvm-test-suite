@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.4 [S4, S7]
-
 
 program roundedConversions_006
   use, intrinsic :: ieee_arithmetic
@@ -51,8 +46,3 @@ program roundedConversions_006
 
   call ieee_set_rounding_mode(saved)
 end program roundedConversions_006
-! CHECK: inexact_supported=T
-! CHECK-NEXT: exact ieee_real(7)=7.0 inexact=F
-! CHECK-NEXT: rounded ieee_real(16777217)=16777216.0 inexact=T
-! CHECK-NEXT: exact ieee_real(3.5_real64,real32)=3.5 inexact=F
-! CHECK-NEXT: rounded ieee_real(1+0.75ulp,real32)_eq_1=T inexact=T

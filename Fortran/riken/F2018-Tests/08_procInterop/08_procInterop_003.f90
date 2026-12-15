@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/08_procInterop_003.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/08_procInterop_003.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/08_procInterop_003.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.8 [S2]
 
 module m
@@ -29,5 +25,3 @@ program main
   call c_show(p, 1)
 end program
 
-! CHECK: pointer_disassociated attribute_ok=1 rank=1 base_addr_null=1
-! CHECK-NEXT: pointer_associated attribute_ok=1 rank=1 base_addr_null=0 lower_bound=-1 extent=3 values 2 4 6

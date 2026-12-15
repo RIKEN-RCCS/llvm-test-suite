@@ -1,0 +1,5 @@
+env_supported=T
+status=1
+length=0
+errmsg_changed=T
+exit 0

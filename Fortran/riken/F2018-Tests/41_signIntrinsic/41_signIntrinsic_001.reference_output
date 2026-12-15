@@ -1,0 +1,8 @@
+kinds_differ=T
+sign(5_ik,-1_ik18)=-5
+kind_is_a(ik)=T
+sign(5_ik18,1_ik)=5
+kind_is_a(ik18)=T
+sign(-5_ik,2_ik18)=5
+sign(5_ik,0_ik18)=5
+exit 0

@@ -1,0 +1,4 @@
+present_d1=3 7 11
+present_d2=9 12
+absent=21
+exit 0

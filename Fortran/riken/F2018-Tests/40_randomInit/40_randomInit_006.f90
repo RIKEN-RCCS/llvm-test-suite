@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.14 [S3]
-
 
 program random_init_006
   implicit none
@@ -64,6 +59,3 @@ program random_init_006
     end if
   end if
 end program random_init_006
-! CHECK: seed_size_ok=T
-! CHECK-NEXT: self_invoke_ok=T
-! CHECK-NEXT: seeds_equal_across_runs=T

@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.28 [S1, S2, S4]
 
 program dimArgumentRestriction_001
@@ -33,9 +29,3 @@ contains
   end subroutine
 end program dimArgumentRestriction_001
 
-! CHECK: all_d1=F F F
-! CHECK-NEXT: any_d1=T T T
-! CHECK-NEXT: parity_d1=T T T
-! CHECK-NEXT: all_d2=F T
-! CHECK-NEXT: any_d2=F T
-! CHECK-NEXT: parity_d2=F T

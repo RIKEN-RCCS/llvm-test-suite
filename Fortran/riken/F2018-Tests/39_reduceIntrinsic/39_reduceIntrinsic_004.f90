@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.11 [S3, S7]
-
 
 program reduce_004
   implicit none
@@ -28,8 +23,3 @@ contains
     first = a
   end function first
 end program reduce_004
-! CHECK: add_dim1=3 7 11
-! CHECK-NEXT: add_dim2=9 12
-! CHECK-NEXT: first_dim1=1 3 5
-! CHECK-NEXT: first_dim2=1 2
-! CHECK-NEXT: rank1_dim1_rank=0

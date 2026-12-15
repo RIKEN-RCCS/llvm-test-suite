@@ -1,0 +1,6 @@
+datatype_supported=T
+use_only: signbit(-1.5)=T
+use_rename: sb(-1.5)=T
+use_intrinsic: signbit(-1.5)=T
+keyword: signbit(x=-1.5)=T
+exit 0

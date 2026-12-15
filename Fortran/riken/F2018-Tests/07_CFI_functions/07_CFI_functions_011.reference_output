@@ -1,0 +1,2 @@
+substring: rc=0 elem_len=3 values bcd ghi
+exit 0

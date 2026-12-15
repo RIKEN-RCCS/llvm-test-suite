@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.3 [S2, S3]
-
 
 program roundingModes_002
   use, intrinsic :: ieee_arithmetic
@@ -28,6 +23,3 @@ program roundingModes_002
 
   call ieee_set_rounding_mode(saved)
 end program roundingModes_002
-! CHECK: get_radix2_eq_omitted=T
-! CHECK-NEXT: set_radix2_effective=T
-! CHECK-NEXT: omitted_follows_radix2=T

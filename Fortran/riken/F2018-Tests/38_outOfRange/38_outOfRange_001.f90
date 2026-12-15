@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.10 [S1, S2, S4, S8]
-
 
 program outOfRange_001
   implicit none
@@ -32,9 +27,3 @@ program outOfRange_001
     write(*,'(A)') 'result_is_default_logical=UNSUPPORTED'
   end if
 end program outOfRange_001
-! CHECK: range_ok=T
-! CHECK-NEXT: huge_ik=F
-! CHECK-NEXT: huge_ik+1=T
-! CHECK-NEXT: -2*huge_ik=T
-! CHECK-NEXT: huge_lk_same_kind=F
-! CHECK-NEXT: result_is_default_logical=T

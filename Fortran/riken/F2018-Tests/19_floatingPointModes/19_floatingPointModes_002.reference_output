@@ -1,0 +1,3 @@
+rounding_restored_after_arith=T
+arith_result_positive=T
+exit 0

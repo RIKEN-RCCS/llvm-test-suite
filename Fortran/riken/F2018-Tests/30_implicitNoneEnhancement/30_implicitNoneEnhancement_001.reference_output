@@ -1,0 +1,4 @@
+ext_sub=6
+ext_fn=12
+implicit_k_is_integer=T
+exit 0

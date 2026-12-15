@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.6 [S1, S2, S3, S4, S6]
-
 
 program testSign_002
   use ieee_arithmetic
@@ -31,8 +26,3 @@ program testSign_002
     write(*,'(A)') 'elemental_rank1=UNSUPPORTED'
   end if
 end program testSign_002
-! CHECK: datatype_supported=T
-! CHECK-NEXT: inf_supported=T
-! CHECK-NEXT: signbit(+inf)=F
-! CHECK-NEXT: signbit(-inf)=T
-! CHECK-NEXT: elemental_rank1=T

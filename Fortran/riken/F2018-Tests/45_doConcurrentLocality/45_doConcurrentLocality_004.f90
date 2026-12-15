@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.19 [S1, S2, S3, S5]
 
 program doConcurrentLocality_004
@@ -19,4 +15,3 @@ program doConcurrentLocality_004
   write(*,'(A,3(I0,1X),I0)') 'r=', r
 end program doConcurrentLocality_004
 
-! CHECK: r=101 102 103 104

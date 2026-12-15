@@ -1,0 +1,4 @@
+CFI_CDESC_T(15) size>=need=1
+CFI_CDESC_T(15) align>=CFI_cdesc_t=1
+rank15 establish==CFI_SUCCESS=1 rank=15 dim14.extent=3
+exit 0

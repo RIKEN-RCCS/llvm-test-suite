@@ -1,0 +1,6 @@
+nan_supported=T
+max_num(qnan,qnan) invalid=F result_nan=T
+min_num(qnan,qnan) invalid=F result_nan=T
+max_num_mag(qnan,qnan) invalid=F result_nan=T
+min_num_mag(qnan,qnan) invalid=F result_nan=T
+exit 0

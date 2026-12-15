@@ -1,0 +1,4 @@
+inexact_consistent=T
+inexact_consistent_other_input=T
+exact_input_no_inexact=T
+exit 0

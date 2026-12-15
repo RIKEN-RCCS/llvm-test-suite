@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.26 [S1]
 
 module m_r
@@ -32,4 +28,3 @@ program recursiveByDefault_001
   write(*,'(A,I0)') 'fact5=', fact(n)
 end program recursiveByDefault_001
 
-! CHECK: fact5=120

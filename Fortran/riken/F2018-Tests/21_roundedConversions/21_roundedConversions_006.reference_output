@@ -1,0 +1,6 @@
+inexact_supported=T
+exact ieee_real(7)=7.0 inexact=F
+rounded ieee_real(16777217)=16777216.0 inexact=T
+exact ieee_real(3.5_real64,real32)=3.5 inexact=F
+rounded ieee_real(1+0.75ulp,real32)_eq_1=T inexact=T
+exit 0

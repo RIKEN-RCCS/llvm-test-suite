@@ -1,0 +1,6 @@
+rank: 15
+rank<=CFI_MAX_RANK: yes
+dim[0].extent: 2
+dim[1:13].extent==1: yes
+dim[14].extent: 3
+exit 0

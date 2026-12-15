@@ -1,0 +1,4 @@
+seed_size_ok=T
+keyword_seeds_equal=T
+keyword_sequences_equal=T
+exit 0

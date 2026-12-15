@@ -1,11 +1,6 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 4.10 [S2, S3]
-
 
 program adjacentNumbers_003
   use, intrinsic :: ieee_arithmetic
@@ -41,7 +36,3 @@ program adjacentNumbers_003
 
   call ieee_set_halting_mode(ieee_invalid, halting)
 end program adjacentNumbers_003
-! CHECK: datatype_supported=T
-! CHECK-NEXT: nan_supported=T
-! CHECK-NEXT: next_up(snan) invalid=T result_nan=T
-! CHECK-NEXT: next_up(normal) invalid=F

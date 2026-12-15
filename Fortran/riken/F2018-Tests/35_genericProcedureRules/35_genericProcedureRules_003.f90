@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.7 [S4]
 
 module m
@@ -44,5 +40,3 @@ program genericProcedureRules_003
   write(*,'(A,A)') 'data=', trim(who)
 end program genericProcedureRules_003
 
-! CHECK: procedure=mixp
-! CHECK-NEXT: data=mixd

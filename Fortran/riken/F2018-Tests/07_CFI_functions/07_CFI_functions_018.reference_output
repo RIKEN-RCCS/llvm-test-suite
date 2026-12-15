@@ -1,0 +1,4 @@
+CFI_establish attribute not in Table 1: rc=16 detected=1 unmodified_if_detected=1
+CFI_allocate attribute other: rc=16 detected=1 unmodified_if_detected=1
+CFI_section upper bound beyond source: rc=20 detected=1 unmodified_if_detected=1
+exit 0

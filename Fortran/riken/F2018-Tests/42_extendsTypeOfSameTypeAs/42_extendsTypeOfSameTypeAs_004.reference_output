@@ -1,0 +1,4 @@
+same(hv%p,ot)=T
+ext(ce,hv%p)=T
+same(ce,pe)=T
+exit 0

@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %cc -c %S/14_allocatableIntentOut_001.c -o %t.o && %flang %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %cc -c %S/14_allocatableIntentOut_001.c -o %t.o && %gfortran %s %t.o -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %cc -c %S/14_allocatableIntentOut_001.c -o %t.o && %nvfortran %s %t.o -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 2.14 [S2]
 
 module m
@@ -30,7 +26,3 @@ program main
   print '(a,l1)', 'allocated=', allocated(a)
 end program
 
-! CHECK: allocated before call=T
-! CHECK-NEXT: base_addr_null on entry=1
-! CHECK-NEXT: descriptor on entry: attribute_ok=1 rank=1 type_ok=1 version_ok=1
-! CHECK-NEXT: allocated=F

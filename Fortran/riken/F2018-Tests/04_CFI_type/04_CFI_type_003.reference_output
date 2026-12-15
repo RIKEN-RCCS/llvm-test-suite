@@ -1,0 +1,6 @@
+a_elem_len: 1
+b_elem_len: 8
+a_is_other: no
+b_is_other: no
+codes_differ: yes
+exit 0

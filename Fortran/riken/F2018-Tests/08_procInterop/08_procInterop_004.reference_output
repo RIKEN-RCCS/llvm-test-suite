@@ -1,0 +1,4 @@
+int scalar=42
+double scalar=1.5
+int array 4 5 6
+exit 0

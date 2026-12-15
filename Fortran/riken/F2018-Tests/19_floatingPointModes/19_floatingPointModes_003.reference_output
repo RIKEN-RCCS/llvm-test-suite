@@ -1,0 +1,4 @@
+restore_snap1_eq_orig=T
+restore_snap2_eq_up=T
+caller_unchanged_after_callee_restore=T
+exit 0

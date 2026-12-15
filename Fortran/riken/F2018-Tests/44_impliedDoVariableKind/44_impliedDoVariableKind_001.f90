@@ -1,9 +1,5 @@
 ! Copyright © RIKEN, Japan. All rights reserved.
 
-! RUN: %if flang %{ %flang %s -o %t && %t | FileCheck %s %}
-! RUN: %if gfortran %{ %gfortran %s -o %t && %t | FileCheck %s %}
-! RUN: %if nvfortran %{ %nvfortran %s -o %t && %t | FileCheck %s %}
-
 ! SPEC: N2161 5.18 [S1]
 
 program impliedDoVariableKind_001
@@ -24,5 +20,3 @@ program impliedDoVariableKind_001
   end if
 end program impliedDoVariableKind_001
 
-! CHECK: ik18_wider=T
-! CHECK-NEXT: beyond_default=1 2 3

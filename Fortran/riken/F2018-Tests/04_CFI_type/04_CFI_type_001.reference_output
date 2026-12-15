@@ -1,0 +1,10 @@
+table2_codes_positive: yes
+other_is_negative: yes
+other_distinct_from_all: yes
+struct_distinct_from_all: yes
+all_slots_seen: yes
+descriptor_codes_positive: yes
+double_is_CFI_type_double: yes
+unique_macro_types_match: yes
+same_type_same_code: yes
+exit 0
