@@ -3,9 +3,16 @@
 # negative tests (expect a compile-time diagnostic) and are not built.
 
 riken_f2018_fortran_tests(
-  19_floatingPointModes_001.f90
   19_floatingPointModes_002.f90
   19_floatingPointModes_003.f90
 )
+
+# Built on x86 only:
+#   19_floatingPointModes_001.f90: halting on floating-point exceptions (IEEE_SUPPORT_HALTING) is processor dependent; the reference output is that of x86-64, where it is supported (it is not on AArch64)
+if(ARCH MATCHES "x86")
+  riken_f2018_fortran_tests(
+    19_floatingPointModes_001.f90
+  )
+endif()
 
 file(COPY lit.local.cfg DESTINATION "${CMAKE_CURRENT_BINARY_DIR}")

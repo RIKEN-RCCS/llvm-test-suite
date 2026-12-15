@@ -64,11 +64,15 @@ has to find `<ISO_Fortran_binding.h>` (clang of the same LLVM as flang
 does).
 
 ## Status
-Validated with the flang 23.1.7 release binaries on x86-64 Linux (Ubuntu
-24.04), configured with `cmake/caches/O3.cmake`: of the 358 `_NNN`/`_tNNN`/
-`_eNNN` sources, 314 are built (302 `_NNN`, 10 `_tNNN`, 2 `_eNNN`), and all
-of them pass, from a clean build directory and in 3 consecutive runs. The
-159 `_cNNN` sources are not built.
+Validated with the flang 23.1.7 release binaries, configured with
+`cmake/caches/O3.cmake`, from a clean build directory and in 3 consecutive
+runs:
+- x86-64 Linux (Ubuntu 24.04): of the 358 `_NNN`/`_tNNN`/`_eNNN` sources,
+  314 are built (302 `_NNN`, 10 `_tNNN`, 2 `_eNNN`), and all of them pass.
+- AArch64 Linux (NVIDIA Grace): 309 are built (the 5 x86-only tests below
+  are not), and all of them pass.
+
+The 159 `_cNNN` sources are not built.
 
 Every `.reference_output` was produced by running the CMake-built test
 through `llvm-lit` (so that `NO_STOP_MESSAGE=1` from `Fortran/lit.local.cfg`
@@ -76,6 +80,14 @@ is in effect), and the `_NNN` ones were checked with FileCheck against the
 original `CHECK` lines. The remaining 44 sources are not built, for the
 reasons below; each directory's `CMakeLists.txt` lists them with the same
 reasons.
+
+### Built on x86 only (5)
+`19_floatingPointModes_001`, `22_fusedMultiplyAdd_004`/`005`/`006` and
+`55_argumentKindRelaxation_007` print whether halting on floating-point
+exceptions is supported (`IEEE_SUPPORT_HALTING`), which is processor
+dependent. Their `.reference_output` is that of x86-64, where it is
+supported; on AArch64 it is not, so they are built only when `ARCH` is
+`x86` (see their directories' `CMakeLists.txt`).
 
 ### flang does not pass the original test (31)
 These tests fail with flang 23.1.7 against their original `CHECK` lines
